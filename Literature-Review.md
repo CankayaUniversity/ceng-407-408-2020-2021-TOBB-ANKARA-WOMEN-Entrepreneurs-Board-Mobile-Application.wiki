@@ -1,4 +1,4 @@
-# A Review of the Mobile Application Literature Relating to Woman Entrepreneurs
+# A Review of the Mobile Application Literature Relating to Woman Entrepreneurs 
 <div align = "center">
 İrem ÖZTÜRK, Mert BAYRAMUSTA, Rana ÇAKMAK, Zeynep ÖZDOĞAN
 
