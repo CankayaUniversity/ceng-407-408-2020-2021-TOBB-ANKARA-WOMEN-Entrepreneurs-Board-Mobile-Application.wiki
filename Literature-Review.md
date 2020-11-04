@@ -1,5 +1,5 @@
 # A Review of the Mobile Application Literature Relating to Woman Entrepreneurs
-
+<div align = "center">
 İrem ÖZTÜRK, Mert BAYRAMUSTA, Rana ÇAKMAK, Zeynep ÖZDOĞAN
 
 {c1611047, c1711006, c1711013, c1711049}@student.cankaya.edu.tr
@@ -7,6 +7,7 @@
 Department of Computer Engineering, Çankaya University
 
 Nov 2, 2020, version 1.0
+</div>
 
 ***
 # Abstract
