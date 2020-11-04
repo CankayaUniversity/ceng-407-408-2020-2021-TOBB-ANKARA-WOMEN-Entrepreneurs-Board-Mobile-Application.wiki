@@ -1,8 +1,11 @@
 # A Review of the Mobile Application Literature Relating to Woman Entrepreneurs
 
 İrem ÖZTÜRK, Mert BAYRAMUSTA, Rana ÇAKMAK, Zeynep ÖZDOĞAN
+
 {c1611047, c1711006, c1711013, c1711049}@student.cankaya.edu.tr
+
 Department of Computer Engineering, Çankaya University
+
 Nov 2, 2020, version 1.0
 
 ***
@@ -100,9 +103,3 @@ In conclusion, to adapt to the world of digital technology, many applications ha
 [13] 	"About Us," [Online]. Available: https://angikad.org.tr/about-us. [Accessed 02 November 2020].
 
 [14] 	"Kadın Girişimciler Kurulu | Hakkımızda," [Online]. Available: https://www.tobb.org.tr/TOBBKadinGirisimcilerKurulu/Sayfalar/Hakkimizda.php. [Accessed 02 November 2020].
-
-
-
-
-
-
