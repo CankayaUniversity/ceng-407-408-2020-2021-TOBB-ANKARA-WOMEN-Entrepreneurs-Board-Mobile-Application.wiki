@@ -6,7 +6,7 @@
 
 Department of Computer Engineering, Çankaya University
 
-Nov 2, 2020, version 1.0
+Nov 23, 2020, version 2.0
 </div>
 
 ***
