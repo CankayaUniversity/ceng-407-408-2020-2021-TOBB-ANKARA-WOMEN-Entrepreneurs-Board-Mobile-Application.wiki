@@ -1,6 +1,3 @@
-
-                         
-
 # Table of Contents
  * **[List of Figures](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/_new#list-of-figures)**
 * **[1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/_new#1-introduction)**
@@ -91,6 +88,8 @@ TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is a project for women 
 -	Allows visitors to see the limited information of the Board members, view the news and the announcements, and request to upload their CV.
 -	Allows admins to perform operations according to their authorities.
 -	Establishes an efficient communication channel between the members and visitors.
+
+
 ## 1.3 Definitions, Abbreviations, Acronyms
 * TOBB: Türkiye Odalar ve Borsalar Birliği
 * IEEE: Institute of Electrics & Electronics Engineering
@@ -197,13 +196,13 @@ Since all of the above software interfaces are components that will run outside 
 
 ### 3.2.1 Member Use Case
 Use Case:
-* 	Login
-* 	Create a profile
-* 	View the feed
-* 	View the CV Bank
-* 	Save appointments to calendar
-* 	Talk with other members
-* 	Logout
+*  Login
+*  Create a profile
+*  View the feed
+*  View the CV Bank
+*  Save appointments to calendar
+*  Talk with other members
+*  Logout
 
 **Diagram:**
 
@@ -218,15 +217,18 @@ Member diagram (Figure 1) explains the basic operations which is related to the 
 
 **Initial Step by Step Description:**
 
-1.  If Membership Administrator approved the registration of the member, they can log in to the application using their Google or Facebook account or by entering their e-mail and password correctly. If not, the application must warn them with an assisting message and member should re-login.
+1.  If Membership Administrator approved the registration of the member, they can log in to the application using their Google or Facebook account or by entering their e-mail and password correctly. 
+* If not, the application must warn them with an assisting message and member should re-login.
 
 1.  	When logged in successfully, the feed page will welcome the member. In this page, member can view the announcements, news and projects.
 
 1. 	If member logs in to the application for the first time, they can create a profile by opening the Profile page. Member can limit who can see their information such as public, private, and only for members. Member’s profile will also function as the member’s CV. Member can also edit their profile page.
 
-1. 	If member opens the CV Bank, they can view the approved CVs by the CV administrator. If no CV is approved by the CV Administrator, the page will be blank.
+1. 	If member opens the CV Bank, they can view the approved CVs by the CV administrator. 
+* If no CV is approved by the CV Administrator, the page will be blank.
 
-1.  	If the member opens the calendar page, they can save their appointments to the calendar. If the appointment/meeting to be saved by the member overlaps with another saved appointment/meeting, the application must show them an assisting error message. If there are no other errors, the application must save that appointment/meeting correctly.
+1.  	If the member opens the calendar page, they can save their appointments to the calendar. If the appointment/meeting to be saved by the member overlaps with another saved appointment/meeting, the application must show them an assisting error message. 
+* If there are no other errors, the application must save that appointment/meeting correctly.
 
 1. 	If member creates a group chat with the members they choose, they can talk with each other. By clicking the icon of the members, member can view other members profiles.
 
@@ -253,6 +255,7 @@ _Figure 2 Visitor Use Case_
 Visitor diagram (Figure 2) explains the basic operations which are related to operations that the visitor and CV Admin can perform. The visitor can view the news, announcements, and the limited information of the members. Apart from these, visitors can also send a request to upload their CVs. CV Admin can approve the sent CV or not.
 
 **Initial Step by Step Description:**
+
 1. 	The visitor enters the application without login.
 1. 	CV Administrator enters the system with a password.
     * 	If the password is incorrect, the administrator should re-login.
@@ -276,8 +279,10 @@ Use Case:
  _Figure 3 CV Administrator Use Case_
 
 **Brief Description:**
+
 CV Administrator diagram (Figure 3) explains the basic operations which is related to the operations that CV Administrator can perform. When administrator enter the CV Administrator’s account, they can check the CV request pool page and administrator can select the CV’s which is compatible.
 Initial Step by Step Description:
+
 1. 	CV Administrator enters the system with a password.
   	* If the password is incorrect, the administrator should re-login.
 1. 	CV Administrator can open CV request pool page.
@@ -301,7 +306,7 @@ Use Case:
 **Brief Description:**
 Advertisement Administrator diagram (Figure 4) explains the basic operations which is related to the operations that Advertisement Administrator can perform. When administrator enter the advertisement administrator’s account, they can check the advertisement request pool page and administrator can select the advertisement which is relevant.
 
-Initial Step by Step Description:
+**Initial Step by Step Description:**
 1. 	Advertisement Administrator enters the system with a password.
   	* If the password is incorrect, the administrator should re-login.
 1. 	Advertisement administrator can open advertisement request pool page.
@@ -326,6 +331,7 @@ _Figure 5 Membership Administrator Use Case_
 In Membership Admin diagram (Figure 5) explains the operations of Membership Admin can perform in the application. Membership Admin can perform the following functions: Login, Check the request form for the member, Approve the request to give a role to a member and Logout.
 
 **Initial Step by Step Description:**
+
 1. 	If Membership Admin selects Login, they log into the system with their information (email/password).
    	* If Membership admin enters wrong information, they need to re-login.
 1. 	If Membership admin enters the application successfully, they check the application whether there is any request form from member.
@@ -336,7 +342,6 @@ In Membership Admin diagram (Figure 5) explains the operations of Membership Adm
 
 ### 3.2.6 Permission Administrator
 Use Case:
-
 *       Login
 * 	Give permission to the other admins
 * 	Logout
