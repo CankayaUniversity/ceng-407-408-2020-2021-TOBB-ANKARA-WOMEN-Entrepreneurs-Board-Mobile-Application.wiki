@@ -150,19 +150,19 @@ Admins will access the application with their e-mail and password. The e-mails w
 ## 2.3 User Characteristic
 
 ### 2.3.1 Members
-* 2.3.1.1 Member must be a member of the TOBB Women Entrepreneurs Board.
-* 2.3.1.2 Member must read and understand Turkish language.
-* 2.3.1.3 Member must have the basic knowledge of how to use a mobile application.  
+*  Member must be a member of the TOBB Women Entrepreneurs Board.
+*  Member must read and understand Turkish language.
+*  Member must have the basic knowledge of how to use a mobile application.  
              
 ### 2.3.2 Administrators
-* 2.3.2.1 Admin must be an individual selected by the TOBB Women Entrepreneurs Board.
-* 2.3.2.2 Admin must read and understand Turkish language.
-* 2.3.2.3 Admin must have the general knowledge of how to use a mobile application. 
+*  Admin must be an individual selected by the TOBB Women Entrepreneurs Board.
+*  Admin must read and understand Turkish language.
+*  Admin must have the general knowledge of how to use a mobile application. 
 
 ### 2.3.3. Visitors
-* 2.3.3.1 Visitor can be any individual.
-* 2.3.3.2 Visitor must read and understand Turkish language.
-* 2.3.3.3 Visitor must know how to use a computer.
+*  Visitor can be any individual.
+*  Visitor must read and understand Turkish language.
+*  Visitor must know how to use a computer.
 
 ## 2.4 Constraints
 The person who wants to register as a member has to fill register form. After sending this form, the Membership Admin will check this form, if approved, the admin will send an email to inform the user that their membership is approved. 
