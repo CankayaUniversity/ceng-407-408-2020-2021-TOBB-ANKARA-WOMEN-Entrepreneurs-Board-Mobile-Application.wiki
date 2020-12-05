@@ -217,18 +217,18 @@ Member diagram (Figure 1) explains the basic operations which is related to the 
 
 **Initial Step by Step Description:**
 
-1.  If Membership Administrator approved the registration of the member, they can log in to the application using their Google or Facebook account or by entering their e-mail and password correctly. 
-* If not, the application must warn them with an assisting message and member should re-login.
+ 1.  If Membership Administrator approved the registration of the member, they can log in to the application using their Google or Facebook account or by entering their e-mail and password correctly. 
+        *  If not, the application must warn them with an assisting message and member should re-login.
 
-1.  	When logged in successfully, the feed page will welcome the member. In this page, member can view the announcements, news and projects.
+1.   	When logged in successfully, the feed page will welcome the member. In this page, member can view the announcements, news and projects.
 
-1. 	If member logs in to the application for the first time, they can create a profile by opening the Profile page. Member can limit who can see their information such as public, private, and only for members. Member’s profile will also function as the member’s CV. Member can also edit their profile page.
+1.  	If member logs in to the application for the first time, they can create a profile by opening the Profile page. Member can limit who can see their information such as public, private, and only for members. Member’s profile will also function as the member’s CV. Member can also edit their profile page.
 
-1. 	If member opens the CV Bank, they can view the approved CVs by the CV administrator. 
-* If no CV is approved by the CV Administrator, the page will be blank.
+1.  	If member opens the CV Bank, they can view the approved CVs by the CV administrator. 
+         *   If no CV is approved by the CV Administrator, the page will be blank.
 
-1.  	If the member opens the calendar page, they can save their appointments to the calendar. If the appointment/meeting to be saved by the member overlaps with another saved appointment/meeting, the application must show them an assisting error message. 
-* If there are no other errors, the application must save that appointment/meeting correctly.
+1.   	If the member opens the calendar page, they can save their appointments to the calendar. If the appointment/meeting to be saved by the member overlaps with another saved appointment/meeting, the application must show them an assisting error message. 
+         * If there are no other errors, the application must save that appointment/meeting correctly.
 
 1. 	If member creates a group chat with the members they choose, they can talk with each other. By clicking the icon of the members, member can view other members profiles.
 
@@ -301,7 +301,7 @@ Use Case:
  
 ![](https://user-images.githubusercontent.com/56334453/101200451-5c270000-3677-11eb-9d6f-e209766ef6c2.png)
 
-            _Figure 4 Advertisement Administrator Use Case_
+ _Figure 4 Advertisement Administrator Use Case_
 
 **Brief Description:**
 Advertisement Administrator diagram (Figure 4) explains the basic operations which is related to the operations that Advertisement Administrator can perform. When administrator enter the advertisement administrator’s account, they can check the advertisement request pool page and administrator can select the advertisement which is relevant.
