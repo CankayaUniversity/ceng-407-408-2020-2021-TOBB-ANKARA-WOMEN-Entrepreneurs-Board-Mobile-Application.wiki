@@ -51,6 +51,7 @@
 
 
 ### List of Figures
+
 *  Figure 1 Member Use Case Diagram
 *  Figure 2 Visitor Use Case Diagram
 *  Figure 3 CV Administrator Use Case Diagram
@@ -76,12 +77,15 @@
 
 
 # 1. Introduction
+
 ## 1.1 Purpose
+
 In this document, the technical description of all software requirements of the TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is provided.  
 This document will explain the specific requirements, user characteristics, product functions and constraints of the application.
 
 
 ## 1.2 Scope of the Project
+
 TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is a project for women in the TOBB Ankara Women Entrepreneurs Board to get to know each other, communicate, and open up.
    This application:
 -	Allows Board members to register to the application, create a profile which will function like their CV, limit who can see their personal information, view the news, announcements, and projects on their feed, view the uploaded CVs on the CV Bank, save their appointments on the calendar and exchange their ideas simultaneously with other members both in private and in a group.
@@ -91,6 +95,7 @@ TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is a project for women 
 
 
 ## 1.3 Definitions, Abbreviations, Acronyms
+
 * TOBB: Türkiye Odalar ve Borsalar Birliği
 * IEEE: Institute of Electrics & Electronics Engineering
 * iOS: iPhone Operating System
@@ -109,12 +114,16 @@ TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is a project for women 
 
 
 ## 1.5 Overview
-This SRS document is prepared in according to the IEEE Std 830-1998, IEEE Recommended Practice for Software Requirements Specifications [1], and the other document specified in subsection 1.4 [2].
-Section 2.0 of the SRS gives a general description of the TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application. It offers product perspectives and functions, dependencies of the application, assumptions, general constraints, and user characteristics. Section 3.0 includes all the details for creating a design accordance with the IEEE Std. 830-1998 Annex A, Template A.3 [1]. This SRS document includes design constraints, functional and performance requirements, external interface, and attributes requirements for the TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application.
+
+This SRS document is prepared according to the IEEE Std 830-1998, IEEE Recommended Practice for Software Requirements Specifications [1], and the other document specified in subsection 1.4 [2].
+Section 2.0 of the SRS gives a general description of the TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application. It offers product perspectives and functions, dependencies of the application, assumptions, general constraints, and user characteristics. Section 3.0 includes all the specific properties for creating the design following the IEEE Std. 830-1998 Annex A, Template A.3 [1]. This SRS document includes design constraints, functional and performance requirements, external interface, and attributes requirements for the TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application.
+
 
 
 # 2. Overall Description
-This section describes the general factors that affect the TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application and its requirements. In order to be easily understandable, this section of SRS presents a background for the requirements. Section 3 of the SRS contains the detailed definition.
+
+This part describes the overall features that affect the TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application and its requirements. To be comprehensible, this section of the document presents a background for the prerequisites. Section 3 of the SRS contains a specific definition.
+
 
 ## 2.1 Product Perspective
 
@@ -123,53 +132,66 @@ This application will have serverless backend architecture so, Amazon Web Servic
 SpringBoot, Micronaut, GraalVM can be used as needed in the development of the system.
 
 ###  2.1.2 User Interfaces
+
 The language of the required user interfaces will be in Turkish.
 
 ### 2.1.3 Hardware Interfaces
+
 The users must have a mobile phone or tablet for using this application.
 
 ### 2.1.4 Software Interfaces
+
 Flutter will be used for the frontend. The application will be a hybrid one that will be able to run on both iOS and Android.  
 
 ### 2.1.5 Communication Interfaces
+
 HTTP-based restful API will be used. Application security will be provided by the TLS certificate. 
 WebSocket will be used if necessary. 
 
 ### 2.1.6 Memory Constraints
+
 Our application has a serverless backend so there are no particular memory constraints. Constraints will be optimized after testing the application's performance requirements. If we need more CPUs from Amazon, it will increase the AWS Lambda’s memory.
 
 ## 2.2 Product Functions
 
 ### 2.2.1 Member Access
+
 Members will access the application with their e-mail and password. The e-mails will be approved by character authorization acceptance. If any of the required information is entered wrong, the application will show them an assisting error message. Besides this, we planned to use Cognito Authentication thus, users will be able to link their accounts with 3rd party applications such as Google or Facebook.
 
 ### 2.2.2 Administrator Access
+
 Admins will access the application with their e-mail and password. The e-mails will be approved by character authorization acceptance. If any of the required information is entered wrong, the application will show them an assisting error message.
 
 ## 2.3 User Characteristic
 
 ### 2.3.1 Members
+
 *  Member must be a member of the TOBB Women Entrepreneurs Board.
 *  Member must read and understand Turkish language.
 *  Member must have the basic knowledge of how to use a mobile application.  
              
 ### 2.3.2 Administrators
+
 *  Admin must be an individual selected by the TOBB Women Entrepreneurs Board.
 *  Admin must read and understand Turkish language.
 *  Admin must have the general knowledge of how to use a mobile application. 
 
 ### 2.3.3. Visitors
+
 *  Visitor can be any individual.
 *  Visitor must read and understand Turkish language.
 *  Visitor must know how to use a computer.
 
 ## 2.4 Constraints
+
 The person who wants to register as a member has to fill register form. After sending this form, the Membership Admin will check this form, if approved, the admin will send an email to inform the user that their membership is approved. 
 
 ## 2.5 Assumptions and Dependencies
+
 Every user of this application must have the appropriate software and hardware configuration stated in previous sections. 
 
 ## 2.6 Apportioning of Requirements
+
 Ankara will become the pilot area (with around 300 members), then the mobile app will start accepting members from all 81 cities of Turkey. Therefore, it is important the project can be maintained and updated efficiently. 
 It is planning to have an advertisement area in the application. Advertisements will go through filtering by Advertisement Admin before shared on the application.
 
@@ -179,22 +201,27 @@ It is planning to have an advertisement area in the application. Advertisements 
 ## 3.1 External Interface Requirements
 
 ### 3.1.1 User Interfaces
+
 There are no external user interfaces.
 
 ### 3.1.2 Hardware Interfaces
+
 This application will have a serverless backend architecture and it will be cloud-based so we do not need any extra hardware interfaces. 
 
 ### 3.1.3 Software Interfaces
+
 Cognito will be used to identify the members’ ID. Authentication and validation of the IDs will be handled in Cognito. Members will also be able to log in with a Google or a Facebook account.
 RDS and/or DynamoDB will be used. 
 S3 will be used for file saving. It is open to the internet, free up to 1TB.
 
 ### 3.1.4 Communication Interfaces
+
 Since all of the above software interfaces are components that will run outside of the application server, communication will be provided by the external software interfaces mentioned above. Besides these, there is no need for an extra communication interface.
 
 ## 3.2 Functional Requirements
 
 ### 3.2.1 Member Use Case
+
 Use Case:
 *  Login
 *  Create a profile
@@ -307,6 +334,7 @@ CV Administrator diagram (Figure 3) explains the basic operations which is relat
 
 
 ### 3.2.4 Advertisement Administrator
+
 Use Case:
 * 	Login
 * 	Check the advertisement requests
@@ -339,6 +367,7 @@ Advertisement Administrator diagram (Figure 4) explains the basic operations whi
 
 
 ### 3.2.5 Membership Administrator
+
 Use Case:
 * 	Login
 * 	Check the request form for member
@@ -372,6 +401,7 @@ In Membership Admin diagram (Figure 5) explains the operations of Membership Adm
 
 
 ### 3.2.6 Permission Administrator
+
 Use Case:
 * Login
 * Give permission to the other admins
@@ -415,23 +445,30 @@ This application is designed for a limited number of women members. It is planne
 ## 3.6 Software System Attributes
 
 ### 3.6.1 Portability
+
 Every user must have a mobile phone or tablet for reaching this application using Google Play Store or App Store.
 The application will be a hybrid one that will be able to run on both iOS and Android.
 
 ### 3.6.2 Performance
+
 The application is planned to be working for a long time.
 
 ### 3.6.3 Adaptability
+
 Ankara will become the pilot area (with around 400 members), then the mobile app will start accepting members from all 81 cities of Turkey. Therefore, it is important the project can be maintained and updated. 
 
 ### 3.6.4 Reliability
+
 The application must operate 95% of the time. The amount of defects should not exceed 15 per function.
 
 ### 3.6.5 Security
-The application has an authorization mechanism for users to identify their different access type. Therefore, different users will have different authorization in order to access the application. The authority permissions will be handled with Cognito. 
+
+This application has an authorization system for users to identify their different access types. Consequently, different users will have non-identical authorization to access the application. The authority permissions will be handled with Cognito. 
 
 ### 3.6.6 Maintainability
-The application can meet the changing requirements easily since the infrastructure of the application would not need major changes. The requirements of the software while evolving will be met by just adding new sub-functions.
+
+The application should meet the changing requirements effortlessly considering the infrastructure of the application do not need major changes. The prerequisites of the application software while developing will be met by adding new sub-functions.
 
 ## 3.7 Other Requirements
+
 There are no other requirements.
