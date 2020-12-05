@@ -290,6 +290,7 @@ Use Case:
 **Brief Description:**
 
 CV Administrator diagram (Figure 3) explains the basic operations which is related to the operations that CV Administrator can perform. When administrator enter the CV Administrator’s account, they can check the CV request pool page and administrator can select the CV’s which is compatible.
+
 **Initial Step by Step Description:**
 
 1. CV Administrator enters the system with a password.
@@ -320,6 +321,7 @@ _Figure 4 Advertisement Administor Use Case_
 
 
 **Brief Description:**
+
 Advertisement Administrator diagram (Figure 4) explains the basic operations which is related to the operations that Advertisement Administrator can perform. When administrator enter the advertisement administrator’s account, they can check the advertisement request pool page and administrator can select the advertisement which is relevant.
 
 **Initial Step by Step Description:**
