@@ -219,7 +219,7 @@ Member diagram (Figure 1) explains the basic operations which is related to the 
 
 1. If Membership Administrator approved the registration of the member, they can log in to the application using their Google or Facebook account or by entering their e-mail and password correctly. 
 
-1.1 If not, the application must warn them with an assisting message and member should re-login.
+     1.1 If not, the application must warn them with an assisting message and member should re-login.
 
 2. When logged in successfully, the feed page will welcome the member. In this page, member can view the announcements, news and projects.
 
@@ -227,11 +227,11 @@ Member diagram (Figure 1) explains the basic operations which is related to the 
 
 4. If member opens the CV Bank, they can view the approved CVs by the CV administrator. 
 
-4.1 If no CV is approved by the CV Administrator, the page will be blank.
+     4.1 If no CV is approved by the CV Administrator, the page will be blank.
 
 5. If the member opens the calendar page, they can save their appointments to the calendar. If the appointment/meeting to be saved by the member overlaps with another saved appointment/meeting, the application must show them an assisting error message. 
 
-5.1 If there are no other errors, the application must save that appointment/meeting correctly.
+     5.1 If there are no other errors, the application must save that appointment/meeting correctly.
 
 6. If member creates a group chat with the members they choose, they can talk with each other. By clicking the icon of the members, member can view other members profiles.
 
@@ -263,7 +263,7 @@ Visitor diagram (Figure 2) explains the basic operations which are related to op
 
 2. CV Administrator enters the system with a password.
 
-2.1 If the password is incorrect, the administrator should re-login.
+      2.1 If the password is incorrect, the administrator should re-login.
 
 3. Visitors can view the news, announcements, and the limited information of the members.
 
@@ -294,13 +294,13 @@ CV Administrator diagram (Figure 3) explains the basic operations which is relat
 
 1. CV Administrator enters the system with a password.
 
-1.1 If the password is incorrect, the administrator should re-login.
+      1.1 If the password is incorrect, the administrator should re-login.
 
 2. CV Administrator can open CV request pool page.
 
 3. CV Administrator can approve CVs which in the CV request pool page.
 
-3.1 If the CV is not compatible, CV Administrator can delete it.
+      3.1 If the CV is not compatible, CV Administrator can delete it.
 
 4. CV Administrator can logout from the account application.
 
@@ -325,13 +325,13 @@ Advertisement Administrator diagram (Figure 4) explains the basic operations whi
 **Initial Step by Step Description:**
 1. Advertisement Administrator enters the system with a password.
 
-1.1 If the password is incorrect, the administrator should re-login.
+      1.1 If the password is incorrect, the administrator should re-login.
 
 2. Advertisement administrator can open advertisement request pool page.
 
 3. Advertisement administrator can approve advertisements which in the advertisement request pool page.
 
-3.1 If the advertisement is not compatible, advertisement administrator can delete it.
+      3.1 If the advertisement is not compatible, advertisement administrator can delete it.
 
 4. Advertisement administrator can logout from the account application.
 
@@ -356,7 +356,7 @@ In Membership Admin diagram (Figure 5) explains the operations of Membership Adm
 
 1. If Membership Admin selects Login, they log into the system with their information (email/password).
 
-1.1 If Membership admin enters wrong information, they need to re-login.
+      1.1 If Membership admin enters wrong information, they need to re-login.
 
 2. If Membership admin enters the application successfully, they check the application whether there is any request form from member.
 
@@ -371,9 +371,9 @@ In Membership Admin diagram (Figure 5) explains the operations of Membership Adm
 
 ### 3.2.6 Permission Administrator
 Use Case:
-*       Login
-* 	Give permission to the other admins
-* 	Logout
+* Login
+* Give permission to the other admins
+* Logout
 
 **Diagram:**
 
@@ -388,7 +388,7 @@ In Permission Admin diagram (Figure 6) explains the operations of Permission Adm
 
 1. If Permission Admin selects Login, they log into the system by their information (email/password).
 
-1.1 If permission admin enters wrong information, they need to re-login.
+      1.1 If permission admin enters wrong information, they need to re-login.
 
 2. If needed, Permission Admin gives permission to the other admins.
 
