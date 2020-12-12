@@ -310,7 +310,7 @@ Use Case:
 
 **Diagram:**
 
- ![](https://user-images.githubusercontent.com/56334453/101200448-5af5d300-3677-11eb-9325-1aea363f98de.png)
+ ![](https://user-images.githubusercontent.com/56334453/101990964-8e111580-3cba-11eb-84ed-b4efb0449af4.png)
 
  _Figure 3 CV Administrator Use Case_
 
@@ -338,14 +338,14 @@ CV Administrator diagram (Figure 3) explains the basic operations which is relat
 Use Case:
 * 	Login
 * 	Check the advertisement requests
-* 	Approved the CV Bank requests
+* 	Approved the advertisement requests
 * 	Logout
 
 **Diagram:**
  
-![](https://user-images.githubusercontent.com/56334453/101200451-5c270000-3677-11eb-9d6f-e209766ef6c2.png)
+![](https://user-images.githubusercontent.com/56334453/101990966-923d3300-3cba-11eb-89a8-1e118c9a2bb4.png)
 
-_Figure 4 Advertisement Administor Use Case_
+_Figure 4 Advertisement AdministratorUse Case_
 
 
 **Brief Description:**
