@@ -424,7 +424,7 @@ In Permission Admin diagram (Figure 6) explains the operations of Permission Adm
 
 2. If needed, Permission Admin gives permission to the other admins.
 
-3. If Permission Admin selects Layout, they exit from the system.
+3. If Permission Admin selects Logout, they exit from the system.
 
 
 ## 3.3 Performance Requirements
