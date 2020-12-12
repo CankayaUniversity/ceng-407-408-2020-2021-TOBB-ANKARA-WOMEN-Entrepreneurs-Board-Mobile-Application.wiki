@@ -310,7 +310,7 @@ Use Case:
 
 **Diagram:**
 
- ![](https://user-images.githubusercontent.com/56334453/101991217-425f6b80-3cbc-11eb-95c0-4261ff02b1b1.png)
+ ![](https://user-images.githubusercontent.com/56334453/101992625-d8e45a80-3cc5-11eb-986b-f7e31fa4b61a.png)
 
  _Figure 3 CV Administrator Use Case_
 
@@ -343,7 +343,7 @@ Use Case:
 
 **Diagram:**
  
-![](https://user-images.githubusercontent.com/56334453/101991222-47241f80-3cbc-11eb-8a6d-57341794d7ea.png)
+![](https://user-images.githubusercontent.com/56334453/101992623-d6820080-3cc5-11eb-9146-de070d23d75f.png)
 
 _Figure 4 Advertisement AdministratorUse Case_
 
