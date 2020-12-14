@@ -376,7 +376,7 @@ Use Case:
 
 **Diagram:**
 
-![](https://user-images.githubusercontent.com/56334453/101200454-5df0c380-3677-11eb-95e4-f849bb4fa4af.jpg) 
+![](https://user-images.githubusercontent.com/56334453/102123179-a5393a00-3e57-11eb-98b4-68a7d70c9aca.jpeg) 
 
 _Figure 5 Membership Administrator Use Case_
 
@@ -409,7 +409,7 @@ Use Case:
 
 **Diagram:**
 
-![](https://user-images.githubusercontent.com/56334453/101200463-5fba8700-3677-11eb-9e32-6954e3be1e3b.jpg)
+![](https://user-images.githubusercontent.com/56334453/102123184-a79b9400-3e57-11eb-8d40-e0c9bed7941e.jpeg)
  
 _Figure 6 Permission Administrator Use Case_
 
