@@ -172,7 +172,7 @@ Section 2.0 of this SDD document gives a general design description of the desig
 
 ### 2.1.1 Class Diagram
 
-![]() 
+![](https://user-images.githubusercontent.com/54441589/103032238-9b5ab980-4570-11eb-868a-03c536b8946e.png)
 
 _Figure 1 Class Diagram of the Application_
 
@@ -715,7 +715,7 @@ Every user of this application must have the appropriate software and hardware c
 
 # 3. Architecture
 
-![]() 
+![](https://user-images.githubusercontent.com/54441589/103032486-2f2c8580-4571-11eb-9383-dae9ced1923a.jpeg)
 
 _Figure 2 Architecture Design of the Application_
 
@@ -750,106 +750,127 @@ Draft version of the main pages of the application are in the section below.
 #### 5.2.1.1 Home page
 
 ![]()
+
 _Figure 3 Home Page of the Application_
 
 #### 5.2.1.2 Register page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032534-508d7180-4571-11eb-84a5-094de0fc2bc3.png)
+
 _Figure 4 Register Page of the Application_
 
 #### 5.2.1.3 Login page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032635-96e2d080-4571-11eb-9286-5809b0c758fa.png)
+
 _Figure 5 Login Page of the Application_
 
 #### 5.2.1.4 Create a Profile Page
 
 ![]()
+
 _Figure 6 Create a Profile Page of the Application_
 
 #### 5.2.1.5 Profile Page
 
 ![]()
+
 _Figure 7 Profile Page of the Application_
 
 #### 5.2.1.6 Edit Profile Page
 
 ![]()
+
 _Figure 8 Edit Profile Page of the Application_
 
 #### 5.2.1.7 Feed Page 
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032657-a7934680-4571-11eb-844a-ac6006a026db.png)
+
 _Figure 9 Feed Page of the Application_
  
 #### 5.2.1.8 Calendar Page
 
 ![]()
+
 _Figure 10 Calendar Page of the Application_
 
 #### 5.2.1.9 Add Meeting Page
 
 ![]()
+
 _Figure 11 Add Meeting Page of the Application_
 
 #### 5.2.1.10 Edit Meeting Page
 
 ![]()
+
 _Figure 12 Edit Meeting Page of the Application_
 
 #### 5.2.1.11 CV Bank Page
 
 ![]()
+
 _Figure 13 CV Bank Page of the Application_
 
 #### 5.2.1.12 Chat Panel Page
 
 ![]()
+
 _Figure 14 Chat Panel Page of the Application_
 
 #### 5.2.1.13 Chat Room Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032702-c72a6f00-4571-11eb-9a59-20d20211ac4a.png)
+
 _Figure 15 Chat Room Page of the Application_
 
 #### 5.2.1.14 Upload CV Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032732-d6a9b800-4571-11eb-84cc-a1d99bfc653c.png)
+
 _Figure 16 Upload CV Page of the Application_
  
 #### 5.2.1.15 CV Requests Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032763-e88b5b00-4571-11eb-917c-94efb591a286.png)
+
 _Figure 17 CV Requests Page of the Application_
  
 #### 5.2.1.16 Approve/Decline CV Page
 
 ![]()
+
 _Figure 18 CV Approve/Decline CV Page of the Application_
 
 #### 5.2.1.17 Advertisement Requests Page
 
 ![]()
+
 _Figure 19 Advertisement Requests Page of the Application_
 
 #### 5.2.1.18 Approve/Decline Advertisement Request Page
 
 ![]()
+
 _Figure 20 Approve/Decline Advertisement Request Page of the Application_
 
 #### 5.2.1.19 Membership Requests Page
 
 ![]()
+
 _Figure 21 Membership Requests Page of the Application_
 
 #### 5.2.1.20 Approve/Decline Membership Request Page
 
 ![]()
+
 _Figure 22 Approve/Decline Membership Request Page of the Application_
 
 #### 5.2.1.21 Permissions Page
 
 ![]()
+
 _Figure 23 Permissions Page of the Application_
 
 # 6.Process Design
@@ -860,32 +881,38 @@ Use cases for all users are in the sections below.
 
 ### 6.1.1 Member
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032822-0f499180-4572-11eb-9cb8-f9d4b097c546.jpg)
+
 _Figure 24 Member Use Case Diagram_
 
 ### 6.1.2 Visitor
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032851-1d97ad80-4572-11eb-8a12-d34aa52bf1c9.png)
+
 _Figure 25 Visitor Use Case Diagram_
    
 ### 6.1.3 CV Administrator
  
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032878-2b4d3300-4572-11eb-8c83-9e1c2a592bb2.png)
+
 _Figure 26 CV Administrator Use Case Diagram_
 
 ### 6.1.4 Advertisement Administrator
  
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032894-356f3180-4572-11eb-9b07-eca3b1525e6b.png)
+
 _Figure 27 Advertisement Administrator Use Case Diagram_
 
 ### 6.1.5 Membership Administrator
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032918-428c2080-4572-11eb-970d-cc9a3fdec2d4.jpg)
+
 _Figure 28 Membership Administrator Use Case Diagram_
  
 ### 6.1.6 Permission Administrator
  
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032952-59327780-4572-11eb-8490-7dbcd5612b31.jpg)
+
 _Figure 29 Permission Administrator Use Case Diagram_
 
 ## 6.2 Sequence Diagrams
@@ -894,49 +921,59 @@ Sequence diagrams for all the members are in sections below.
 
 ### 6.2.1 Member
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032965-651e3980-4572-11eb-8a58-9577f5c73701.png)
+
 _Figure 30.1 Member Sequence Diagram_
  
-![]()
+![](https://user-images.githubusercontent.com/54441589/103032989-78310980-4572-11eb-976b-af2707648bc5.png)
+
 _Figure 30.2 Member Sequence Diagram (continued)_
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103033002-82eb9e80-4572-11eb-94db-a76194d84aa4.png)
+
 _Figure 30.3 Member Sequence Diagram (continued)_
 
 
 ### 6.2.2 Visitor
  
-![]()
+![](https://user-images.githubusercontent.com/54441589/103033019-90a12400-4572-11eb-8e45-406130003f58.png)
+
 _Figure 31 Visitor Sequence Diagram_
 
 ### 6.2.3 CV Administrator
  
-![]()
+![](https://user-images.githubusercontent.com/54441589/103033043-9ac32280-4572-11eb-8496-fcde513d9909.png)
+
 _Figure 32 CV Administrator Sequence Diagram_
 
 ### 6.2.4 Advertisement Administrator
  
-![]()
+![](https://user-images.githubusercontent.com/54441589/103033068-a57db780-4572-11eb-954d-8da3cd981a74.png)
+
 _Figure 33 Advertisement Administrator Sequence Diagram_
 
 ### 6.2.5 Member-To-Be
  
-![]()
+![](https://user-images.githubusercontent.com/54441589/103033081-b0d0e300-4572-11eb-8795-4b8fa5a988a4.jpg)
+
 _Figure 34 Member-To-Be Sequence Diagram_
 
 ### 6.2.6 Membership Administrator
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103033092-bb8b7800-4572-11eb-89f1-8cfccbb3f52c.jpg)
+
 _Figure 35 Membership Administrator Sequence Diagram_
 
 ### 6.2.7 Permission Administrator
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103033121-cba35780-4572-11eb-958a-83a8d11e29ee.jpg)
+
 _Figure 36 Permission Administrator Sequence Diagram_
 
 # 7.Database Design
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103033138-d65dec80-4572-11eb-8136-20a2dc90689d.png)
+
 _Figure 37 Database Design of the Application_
 
 Figure 37 shows the database design of the application. News, Hobbies, Meetings, Competences, Languages, Certificates, Projects, Group, GroupMembers and GroupMessages are referenced to the User table with userId key. User, AdvertisementRequests, RegisterForms and UserRoles tables are referenced to the Roles table with the roleId key. GroupMembers and GroupMessages tables are referenced to the Group table with the groupId key.
