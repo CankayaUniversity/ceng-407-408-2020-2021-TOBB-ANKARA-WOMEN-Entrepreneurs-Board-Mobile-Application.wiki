@@ -63,7 +63,7 @@
 * * * * [5.2.1.18 Approve/Decline Advertisement Request Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52118-approvedecline-advertisement-request-page)
 * * * * [5.2.1.19 Membership Requests Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52119-membership-requests-page)
 * * * * [5.2.1.20 Approve/Decline Membership Request Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52120-approvedecline-membership-request-page)
-* * * * [5.2.1.21 Permission Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52121-permission-page)
+* * * * [5.2.1.21 Permissions Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52121-permissions-page)
 * **[6.Process Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#6process-design)**
 * * [6.1 Use Cases](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#61-use-cases)
 * * [6.1.1 Member](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#611-member)
@@ -108,7 +108,7 @@
 * Figure 20 Approve/Decline Advertisement Request Page of the Application
 * Figure 21 Membership Requests Page of the Application
 * Figure 22 Approve/Decline Membership Request Page of the Application
-* Figure 23 Permission Page of the Application
+* Figure 23 Permissions Page of the Application
 * Figure 24 Member Use Case Diagram
 * Figure 25 Visitor Use Case Diagram
 * Figure 26 CV Administrator Use Case Diagram
@@ -117,11 +117,11 @@
 * Figure 29 Permission Administrator Use Case Diagram
 * Figure 30  Member Sequence Diagram 
 * Figure 31 Visitor Sequence Diagram 
-* Figure 32 CV Admin Sequence Diagram 
-* Figure 33 Advertisement Admin Sequence Diagram
+* Figure 32 CV Administrator Sequence Diagram 
+* Figure 33 Advertisement Administrator Sequence Diagram
 * Figure 34 Member-To-Be Sequence Diagram
-* Figure 35 Membership Admin Sequence Diagram
-* Figure 36 Permission Admin Sequence Diagram
+* Figure 35 Membership Administrator Sequence Diagram
+* Figure 36 Permission Administrator Sequence Diagram
 * Figure 37 Database Design of the Application
 
 
@@ -847,10 +847,10 @@ _Figure 21 Membership Requests Page of the Application_
 ![]()
 _Figure 22 Approve/Decline Membership Request Page of the Application_
 
-#### 5.2.1.21 Permission Page
+#### 5.2.1.21 Permissions Page
 
 ![]()
-_Figure 23 CV Permission Page of the Application_
+_Figure 23 Permissions Page of the Application_
 
 # 6.Process Design
 
