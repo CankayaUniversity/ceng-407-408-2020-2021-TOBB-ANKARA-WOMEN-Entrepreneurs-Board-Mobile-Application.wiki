@@ -743,7 +743,7 @@ The users will access the application by downloading it from either Google Play 
 
 ## 5.2 Screen Definitions
 
-Draft version of the main pages of the application are in the section below. Since the application will be a hybrid one, half of the page descriptions are shown in an Android mobile device, while the other half is shown in an iOS mobile device. 
+Draft version of the main pages of the application are in the section below. Since the application will be a hybrid one, half of the page descriptions are shown in the Android mobile devices, while the other half are shown in the iOS mobile devices. 
 
 ### 5.2.1 Page descriptions
 
