@@ -952,7 +952,7 @@ _Figure 30 Permission Administrator Use Case Diagram_
 
 ## 6.2 Sequence Diagrams
 
-Sequence diagrams for all the members are in sections below.
+Sequence diagrams for all users are in sections below.
 
 ### 6.2.1 Member
 
