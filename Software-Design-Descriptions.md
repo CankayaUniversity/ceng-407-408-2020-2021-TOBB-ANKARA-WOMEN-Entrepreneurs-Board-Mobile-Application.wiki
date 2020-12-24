@@ -30,7 +30,8 @@
 * * * [2.2.18 Approve/Decline the advertisement request](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2218-approvedecline-the-advertisement-request)
 * * * [2.2.19 Check the request forms from member-to-be](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2219-check-the-request-forms-from-member-to-be)
 * * * [2.2.20 Approve/Decline the membership request](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2220-approvedecline-the-membership-request)
-* * * [2.2.21 Give permissions to the other admins](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2221-give-permissions-to-the-other-admins)
+* * * [2.2.21 List Roles]()
+* * * [2.2.22 Give/Take permissions to the users]()
 * * [2.3 Tools Used](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#23-tools-used)
 * * [2.4 Constraints](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#24-constraints)
 * * [2.5 Assumptions and Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#25-assumptions-and-dependencies)
@@ -63,7 +64,8 @@
 * * * * [5.2.1.18 Approve/Decline Advertisement Request Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52118-approvedecline-advertisement-request-page)
 * * * * [5.2.1.19 Membership Requests Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52119-membership-requests-page)
 * * * * [5.2.1.20 Approve/Decline Membership Request Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52120-approvedecline-membership-request-page)
-* * * * [5.2.1.21 Permissions Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52121-permissions-page)
+* * * * [5.2.1.21 Roles Page]()
+* * * * [5.2.1.22 Give/Take Role Page]()
 * **[6.Process Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#6process-design)**
 * * [6.1 Use Cases](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#61-use-cases)
 * * [6.1.1 Member](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#611-member)
@@ -108,21 +110,22 @@
 * Figure 20 Approve/Decline Advertisement Request Page of the Application
 * Figure 21 Membership Requests Page of the Application
 * Figure 22 Approve/Decline Membership Request Page of the Application
-* Figure 23 Permissions Page of the Application
-* Figure 24 Member Use Case Diagram
-* Figure 25 Visitor Use Case Diagram
-* Figure 26 CV Administrator Use Case Diagram
-* Figure 27 Advertisement Administrator Use Case Diagram
-* Figure 28 Membership Administrator Use Case Diagram
-* Figure 29 Permission Administrator Use Case Diagram
-* Figure 30  Member Sequence Diagram 
-* Figure 31 Visitor Sequence Diagram 
-* Figure 32 CV Administrator Sequence Diagram 
-* Figure 33 Advertisement Administrator Sequence Diagram
-* Figure 34 Member-To-Be Sequence Diagram
-* Figure 35 Membership Administrator Sequence Diagram
-* Figure 36 Permission Administrator Sequence Diagram
-* Figure 37 Database Design of the Application
+* Figure 23 Roles Page of the Application
+* Figure 24 Give/Take Role Page of the Application
+* Figure 25 Member Use Case Diagram
+* Figure 26 Visitor Use Case Diagram
+* Figure 27 CV Administrator Use Case Diagram
+* Figure 28 Advertisement Administrator Use Case Diagram
+* Figure 29 Membership Administrator Use Case Diagram
+* Figure 30 Permission Administrator Use Case Diagram
+* Figure 31  Member Sequence Diagram 
+* Figure 32 Visitor Sequence Diagram 
+* Figure 33 CV Administrator Sequence Diagram 
+* Figure 34 Advertisement Administrator Sequence Diagram
+* Figure 35 Member-To-Be Sequence Diagram
+* Figure 36 Membership Administrator Sequence Diagram
+* Figure 37 Permission Administrator Sequence Diagram
+* Figure 38 Database Design of the Application
 
 
 
@@ -673,24 +676,48 @@ Priority: High
 
 Assumptions: The Membership Administrator must be connected to the internet.
 
-### 2.2.21 Give permissions to the other admins
+### 2.2.21 List Roles
 
-Summary: Permission Administrator can give permission to the other admins.
+Summary: Permission Administrator can list the roles given to the users.
 
 Actor: Permission Administrator
 
-Trigger: Give Permission button
+Trigger: Refresh button
 
 Precondition: Permission Administrator must log in to the application.
 
 Basic Sequence:
 
-1.	Permission Administrator must open the Permission Requests page.
-2.	After selecting an admin-to-be person, the Permission Administrator can assign an admin role to them. 
+1.	Permission Administrator must open the Roles page. All users with their roles will be listed on this page.
+2.	By hitting the Refresh button, the Permission Administrator can refresh the page. 
+3.	Permission Administrator can scroll down through the Roles page. 
+4.	Permission Administrator can view the respective user’s roles to change it by hitting on it.
 
 Exception: Database connection can be failed.
 
-Post Condition: No exceptional scenario.
+Post Condition: By hitting the Refresh button, the Membership Requests page will be refreshed.
+
+Priority: High
+
+Assumptions: The Permission Administrator must be connected to the internet.
+
+### 2.2.22 Give/Take permissions to the users
+
+Summary: Permission Administrator can give roles to the other users.
+
+Actor: Permission Administrator
+
+Trigger: Check button
+
+Precondition: Permission Administrator must log in to the application, open the Permissions page and select a user.
+
+Basic Sequence:
+
+1.	After selecting the user, the Permission Administrator can give an admin role to them or take an admin role from them using the check button. 
+
+Exception: Database connection can be failed.
+
+Post Condition: If a role is given, selected user will have the authority according to their given permission. If a role is taken, selected user will lose the authority.
 
 Priority: High
 
@@ -749,7 +776,7 @@ Draft version of the main pages of the application are in the section below. Sin
 
 #### 5.2.1.1 Home page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094272-01494e80-460e-11eb-9996-1a217e7641bf.png)
 
 _Figure 3 Home Page of the Application_
 
@@ -767,19 +794,21 @@ _Figure 5 Login Page of the Application_
 
 #### 5.2.1.4 Create a Profile Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094291-0efed400-460e-11eb-9dfb-cb8ecb7f4c09.png)
+![](https://user-images.githubusercontent.com/54441589/103094313-1de58680-460e-11eb-9bef-95c73f0ddeca.png)
 
 _Figure 6 Create a Profile Page of the Application_
 
 #### 5.2.1.5 Profile Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094347-3f467280-460e-11eb-8d90-e9dcd5ac888e.png)
 
 _Figure 7 Profile Page of the Application_
 
 #### 5.2.1.6 Edit Profile Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094365-4bcacb00-460e-11eb-9f8b-2546b6438af1.png)
+![](https://user-images.githubusercontent.com/54441589/103094386-57b68d00-460e-11eb-83c1-b18614c600fa.png)
 
 _Figure 8 Edit Profile Page of the Application_
 
@@ -791,31 +820,31 @@ _Figure 9 Feed Page of the Application_
  
 #### 5.2.1.8 Calendar Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094401-6d2bb700-460e-11eb-8880-c864a701c4ae.png)
 
 _Figure 10 Calendar Page of the Application_
 
 #### 5.2.1.9 Add Meeting Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094412-787ee280-460e-11eb-9101-31abe5df5ab0.png)
 
 _Figure 11 Add Meeting Page of the Application_
 
 #### 5.2.1.10 Edit Meeting Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094424-83397780-460e-11eb-82ac-a9e36b6d47e5.png)
 
 _Figure 12 Edit Meeting Page of the Application_
 
 #### 5.2.1.11 CV Bank Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094446-90566680-460e-11eb-9cb0-79d18fa9025c.png)
 
 _Figure 13 CV Bank Page of the Application_
 
 #### 5.2.1.12 Chat Panel Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094457-99dfce80-460e-11eb-84b7-0168196e8739.png)
 
 _Figure 14 Chat Panel Page of the Application_
 
@@ -839,39 +868,45 @@ _Figure 17 CV Requests Page of the Application_
  
 #### 5.2.1.16 Approve/Decline CV Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094469-a6fcbd80-460e-11eb-90da-72e5d0467c51.png)
 
 _Figure 18 CV Approve/Decline CV Page of the Application_
 
 #### 5.2.1.17 Advertisement Requests Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094487-b419ac80-460e-11eb-838d-e9faf9e68754.jpg)
 
 _Figure 19 Advertisement Requests Page of the Application_
 
 #### 5.2.1.18 Approve/Decline Advertisement Request Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094502-c4ca2280-460e-11eb-9cb9-5bb2071d29ea.jpg)
 
 _Figure 20 Approve/Decline Advertisement Request Page of the Application_
 
 #### 5.2.1.19 Membership Requests Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094517-ceec2100-460e-11eb-81a3-10a080e1caeb.jpg)
 
 _Figure 21 Membership Requests Page of the Application_
 
 #### 5.2.1.20 Approve/Decline Membership Request Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094530-dca1a680-460e-11eb-9afc-c0be751da500.jpg)
 
 _Figure 22 Approve/Decline Membership Request Page of the Application_
 
-#### 5.2.1.21 Permissions Page
+#### 5.2.1.21 Roles Page
 
-![]()
+![](https://user-images.githubusercontent.com/54441589/103094546-e9be9580-460e-11eb-9cc0-949c5684b95a.png)
 
-_Figure 23 Permissions Page of the Application_
+_Figure 23 Roles Page of the Application_
+
+#### 5.2.1.22 Give/Take Role Page
+
+![](https://user-images.githubusercontent.com/54441589/103094564-f9d67500-460e-11eb-96d5-781d96f44071.jpg)
+
+_Figure 24 Give/Take Role Page of the Application_
 
 # 6.Process Design
 
@@ -883,37 +918,37 @@ Use cases for all users are in the sections below.
 
 ![](https://user-images.githubusercontent.com/54441589/103032822-0f499180-4572-11eb-9cb8-f9d4b097c546.jpg)
 
-_Figure 24 Member Use Case Diagram_
+_Figure 25 Member Use Case Diagram_
 
 ### 6.1.2 Visitor
 
 ![](https://user-images.githubusercontent.com/54441589/103032851-1d97ad80-4572-11eb-8a12-d34aa52bf1c9.png)
 
-_Figure 25 Visitor Use Case Diagram_
+_Figure 26 Visitor Use Case Diagram_
    
 ### 6.1.3 CV Administrator
  
 ![](https://user-images.githubusercontent.com/54441589/103032878-2b4d3300-4572-11eb-8c83-9e1c2a592bb2.png)
 
-_Figure 26 CV Administrator Use Case Diagram_
+_Figure 27 CV Administrator Use Case Diagram_
 
 ### 6.1.4 Advertisement Administrator
  
 ![](https://user-images.githubusercontent.com/54441589/103032894-356f3180-4572-11eb-9b07-eca3b1525e6b.png)
 
-_Figure 27 Advertisement Administrator Use Case Diagram_
+_Figure 28 Advertisement Administrator Use Case Diagram_
 
 ### 6.1.5 Membership Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103032918-428c2080-4572-11eb-970d-cc9a3fdec2d4.jpg)
 
-_Figure 28 Membership Administrator Use Case Diagram_
+_Figure 29 Membership Administrator Use Case Diagram_
  
 ### 6.1.6 Permission Administrator
  
 ![](https://user-images.githubusercontent.com/54441589/103032952-59327780-4572-11eb-8490-7dbcd5612b31.jpg)
 
-_Figure 29 Permission Administrator Use Case Diagram_
+_Figure 30 Permission Administrator Use Case Diagram_
 
 ## 6.2 Sequence Diagrams
 
@@ -923,57 +958,57 @@ Sequence diagrams for all the members are in sections below.
 
 ![](https://user-images.githubusercontent.com/54441589/103032965-651e3980-4572-11eb-8a58-9577f5c73701.png)
 
-_Figure 30.1 Member Sequence Diagram_
+_Figure 31.1 Member Sequence Diagram_
  
 ![](https://user-images.githubusercontent.com/54441589/103032989-78310980-4572-11eb-976b-af2707648bc5.png)
 
-_Figure 30.2 Member Sequence Diagram (continued)_
+_Figure 31.2 Member Sequence Diagram (continued)_
 
 ![](https://user-images.githubusercontent.com/54441589/103033002-82eb9e80-4572-11eb-94db-a76194d84aa4.png)
 
-_Figure 30.3 Member Sequence Diagram (continued)_
+_Figure 31.3 Member Sequence Diagram (continued)_
 
 
 ### 6.2.2 Visitor
  
 ![](https://user-images.githubusercontent.com/54441589/103033019-90a12400-4572-11eb-8e45-406130003f58.png)
 
-_Figure 31 Visitor Sequence Diagram_
+_Figure 32 Visitor Sequence Diagram_
 
 ### 6.2.3 CV Administrator
  
 ![](https://user-images.githubusercontent.com/54441589/103033043-9ac32280-4572-11eb-8496-fcde513d9909.png)
 
-_Figure 32 CV Administrator Sequence Diagram_
+_Figure 33 CV Administrator Sequence Diagram_
 
 ### 6.2.4 Advertisement Administrator
  
 ![](https://user-images.githubusercontent.com/54441589/103033068-a57db780-4572-11eb-954d-8da3cd981a74.png)
 
-_Figure 33 Advertisement Administrator Sequence Diagram_
+_Figure 34 Advertisement Administrator Sequence Diagram_
 
 ### 6.2.5 Member-To-Be
  
 ![](https://user-images.githubusercontent.com/54441589/103033081-b0d0e300-4572-11eb-8795-4b8fa5a988a4.jpg)
 
-_Figure 34 Member-To-Be Sequence Diagram_
+_Figure 35 Member-To-Be Sequence Diagram_
 
 ### 6.2.6 Membership Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103033092-bb8b7800-4572-11eb-89f1-8cfccbb3f52c.jpg)
 
-_Figure 35 Membership Administrator Sequence Diagram_
+_Figure 36 Membership Administrator Sequence Diagram_
 
 ### 6.2.7 Permission Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103033121-cba35780-4572-11eb-958a-83a8d11e29ee.jpg)
 
-_Figure 36 Permission Administrator Sequence Diagram_
+_Figure 37 Permission Administrator Sequence Diagram_
 
 # 7.Database Design
 
 ![](https://user-images.githubusercontent.com/54441589/103033138-d65dec80-4572-11eb-8136-20a2dc90689d.png)
 
-_Figure 37 Database Design of the Application_
+_Figure 38 Database Design of the Application_
 
-Figure 37 shows the database design of the application. News, Hobbies, Meetings, Competences, Languages, Certificates, Projects, Group, GroupMembers and GroupMessages are referenced to the User table with userId key. User, AdvertisementRequests, RegisterForms and UserRoles tables are referenced to the Roles table with the roleId key. GroupMembers and GroupMessages tables are referenced to the Group table with the groupId key.
+Figure 38 shows the database design of the application. News, Hobbies, Meetings, Competences, Languages, Certificates, Projects, Group, GroupMembers and GroupMessages are referenced to the User table with userId key. User, AdvertisementRequests, RegisterForms and UserRoles tables are referenced to the Roles table with the roleId key. GroupMembers and GroupMessages tables are referenced to the Group table with the groupId key.
