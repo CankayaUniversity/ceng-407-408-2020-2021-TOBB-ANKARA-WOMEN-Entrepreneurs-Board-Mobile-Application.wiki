@@ -88,7 +88,7 @@
 
 ### List of Figures
 
-* Figure 1 Class Diagram of the Application
+* [Figure 1 Class Diagram of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#211-class-diagram)
 * Figure 2 Architecture Design of the Application
 * Figure 3 Home Page of the Application
 * Figure 4 Register Page of the Application
@@ -795,7 +795,7 @@ _Figure 5 Login Page of the Application_
 #### 5.2.1.4 Create a Profile Page
 
 ![](https://user-images.githubusercontent.com/54441589/103094291-0efed400-460e-11eb-9dfb-cb8ecb7f4c09.png)
-![](https://user-images.githubusercontent.com/54441589/103094313-1de58680-460e-11eb-9bef-95c73f0ddeca.png)
+![](https://user-images.githubusercontent.com/54441589/103140227-46947b80-46f5-11eb-8beb-e53689d31d5b.png)
 
 _Figure 6 Create a Profile Page of the Application_
 
@@ -807,8 +807,8 @@ _Figure 7 Profile Page of the Application_
 
 #### 5.2.1.6 Edit Profile Page
 
-![](https://user-images.githubusercontent.com/54441589/103094365-4bcacb00-460e-11eb-9f8b-2546b6438af1.png)
-![](https://user-images.githubusercontent.com/54441589/103094386-57b68d00-460e-11eb-83c1-b18614c600fa.png)
+![](https://user-images.githubusercontent.com/54441589/103140228-48f6d580-46f5-11eb-8099-1640d2f172fa.png)
+![](https://user-images.githubusercontent.com/54441589/103140232-4ac09900-46f5-11eb-9289-d19f5167f53b.png)
 
 _Figure 8 Edit Profile Page of the Application_
 
