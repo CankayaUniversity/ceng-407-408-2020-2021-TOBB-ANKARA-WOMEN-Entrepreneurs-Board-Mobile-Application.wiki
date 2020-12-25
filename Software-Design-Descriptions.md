@@ -89,43 +89,43 @@
 ### List of Figures
 
 * [Figure 1 Class Diagram of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#211-class-diagram)
-* Figure 2 Architecture Design of the Application
-* Figure 3 Home Page of the Application
-* Figure 4 Register Page of the Application
-* Figure 5 Login Page of the Application
-* Figure 6 Create a Profile Page of the Application
-* Figure 7 Profile Page of the Application
-* Figure 8 Edit Profile Page of the Application
-* Figure 9 Feed Page of the Application
-* Figure 10 Calendar Page of the Application
-* Figure 11 Add Meeting Page of the Application
-* Figure 12 Edit Meeting Page of the Application
-* Figure 13 CV Bank Page of the Application
-* Figure 14 Chat Panel Page of the Application
-* Figure 15 Chat Room Page of the Application
-* Figure 16 Upload CV Page of the Application
-* Figure 17 CV Requests Page of the Application
-* Figure 18 Approve/Decline CV Page of the Application
-* Figure 19 Advertisement Requests Page of the Application
-* Figure 20 Approve/Decline Advertisement Request Page of the Application
-* Figure 21 Membership Requests Page of the Application
-* Figure 22 Approve/Decline Membership Request Page of the Application
-* Figure 23 Roles Page of the Application
-* Figure 24 Give/Take Role Page of the Application
-* Figure 25 Member Use Case Diagram
-* Figure 26 Visitor Use Case Diagram
-* Figure 27 CV Administrator Use Case Diagram
-* Figure 28 Advertisement Administrator Use Case Diagram
-* Figure 29 Membership Administrator Use Case Diagram
-* Figure 30 Permission Administrator Use Case Diagram
-* Figure 31  Member Sequence Diagram 
-* Figure 32 Visitor Sequence Diagram 
-* Figure 33 CV Administrator Sequence Diagram 
-* Figure 34 Advertisement Administrator Sequence Diagram
-* Figure 35 Member-To-Be Sequence Diagram
-* Figure 36 Membership Administrator Sequence Diagram
-* Figure 37 Permission Administrator Sequence Diagram
-* Figure 38 Database Design of the Application
+* [Figure 2 Architecture Design of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#3-architecture)
+* [Figure 3 Home Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5211-home-page)
+* [Figure 4 Register Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5212-register-page)
+* [Figure 5 Login Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5213-login-page)
+* [Figure 6 Create a Profile Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5214-create-a-profile-page)
+* [Figure 7 Profile Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5215-profile-page)
+* [Figure 8 Edit Profile Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5216-edit-profile-page)
+* [Figure 9 Feed Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5217-feed-page)
+* [Figure 10 Calendar Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5218-calendar-page)
+* [Figure 11 Add Meeting Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5219-add-meeting-page)
+* [Figure 12 Edit Meeting Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52110-edit-meeting-page)
+* [Figure 13 CV Bank Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52111-cv-bank-page)
+* [Figure 14 Chat Panel Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52112-chat-panel-page)
+* [Figure 15 Chat Room Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52113-chat-room-page)
+* [Figure 16 Upload CV Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52114-upload-cv-page)
+* [Figure 17 CV Requests Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52115-cv-requests-page)
+* [Figure 18 Approve/Decline CV Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52116-approvedecline-cv-page)
+* [Figure 19 Advertisement Requests Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52117-advertisement-requests-page)
+* [Figure 20 Approve/Decline Advertisement Request Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52118-approvedecline-advertisement-request-page)
+* [Figure 21 Membership Requests Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52119-membership-requests-page)
+* [Figure 22 Approve/Decline Membership Request Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52120-approvedecline-membership-request-page)
+* [Figure 23 Roles Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52121-roles-page)
+* [Figure 24 Give/Take Role Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52122-givetake-role-page)
+* [Figure 25 Member Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#611-member)
+* [Figure 26 Visitor Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#612-visitor)
+* [Figure 27 CV Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#613-cv-administrator)
+* [Figure 28 Advertisement Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#614-advertisement-administrator)
+* [Figure 29 Membership Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#615-membership-administrator)
+* [Figure 30 Permission Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#616-permission-administrator)
+* [Figure 31  Member Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#621-member) 
+* [Figure 32 Visitor Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#622-visitor) 
+* [Figure 33 CV Administrator Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#623-cv-administrator) 
+* [Figure 34 Advertisement Administrator Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#624-advertisement-administrator)
+* [Figure 35 Member-To-Be Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#625-member-to-be)
+* [Figure 36 Membership Administrator Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#626-membership-administrator)
+* [Figure 37 Permission Administrator Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#627-permission-administrator)
+* [Figure 38 Database Design of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#7database-design)
 
 
 
