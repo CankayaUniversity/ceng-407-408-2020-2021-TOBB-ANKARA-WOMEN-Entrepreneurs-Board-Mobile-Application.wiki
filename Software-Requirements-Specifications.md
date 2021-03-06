@@ -84,12 +84,15 @@ This document will explain the specific requirements, user characteristics, prod
 
 ## 1.2 Scope of the Project
 
-W-COOP - TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is a project for women in the TOBB Ankara Women Entrepreneurs Board to get to know each other, communicate, and open up.
-   This application:
--	Allows Board members to register to the application, create a profile which will function like their CV, limit who can see their personal information, view the news, announcements, and projects on their feed, view the uploaded CVs on the CV Bank, save their appointments on the calendar and exchange their ideas simultaneously with other members both in private and in a group.
--	Allows visitors to see the limited information of the Board members, view the news and the announcements, and request to upload their CV.
--	Allows admins to perform operations according to their authorities.
--	Establishes an efficient communication channel between the members and visitors.
+W-COOP - TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is a project for women in the TOBB Ankara Women Entrepreneurs Board to get to know each other, communicate, and open up. 
+
+This application: 
+
+* Allows Board members to register to the application, create a profile which will function as their CV, limit who can see their personal information, view the news, announcements, and projects on their feed, upload other people’s CVs to the CV Bank page and view the uploaded CVs, and exchange their ideas simultaneously with other members both in private and in a group. 
+
+* Allows admins to perform operations according to their authorities. 
+
+* Establishes an efficient communication channel between the members. 
 
 
 ## 1.3 Definitions, Abbreviations, Acronyms
@@ -277,7 +280,7 @@ Use Case:
 
 **Brief Description:**
 
-CV Administrator diagram (Figure 3) explains the basic operations which is related to the operations that CV Administrator can perform. When administrator enter the CV Administrator’s account, they can check the CV request pool page and administrator can select the CV’s which is compatible.
+CV Administrator diagram (Figure 2) explains the basic operations which is related to the operations that CV Administrator can perform. When administrator enter the CV Administrator’s account, they can check the CV request pool page and administrator can select the CV’s which is compatible.
 
 **Initial Step by Step Description:**
 
@@ -311,7 +314,7 @@ _Figure 3 Advertisement AdministratorUse Case_
 
 **Brief Description:**
 
-Advertisement Administrator diagram (Figure 4) explains the basic operations which is related to the operations that Advertisement Administrator can perform. When administrator enter the advertisement administrator’s account, they can check the advertisement request pool page and administrator can select the advertisement which is relevant.
+Advertisement Administrator diagram (Figure 3) explains the basic operations which is related to the operations that Advertisement Administrator can perform. When administrator enter the advertisement administrator’s account, they can check the advertisement request pool page and administrator can select the advertisement which is relevant.
 
 **Initial Step by Step Description:**
 1. Advertisement Administrator enters the system with a password.
@@ -342,7 +345,7 @@ Use Case:
 _Figure 4 Membership Administrator Use Case_
 
 **Brief Description:**
-In Membership Admin diagram (Figure 5) explains the operations of Membership Admin can perform in the application. Membership Admin can perform the following functions: Login, Check the request form for the member, Approve the request to give a role to a member and Logout.
+In Membership Admin diagram (Figure 4) explains the operations of Membership Admin can perform in the application. Membership Admin can perform the following functions: Login, Check the request form for the member, Approve the request to give a role to a member and Logout.
 
 **Initial Step by Step Description:**
 
@@ -375,7 +378,7 @@ Use Case:
 _Figure 5 Permission Administrator Use Case_
 
 **Brief Description:**
-In Permission Admin diagram (Figure 6) explains the operations of Permission Admin can perform in the application. Permission Admin can perform the following functions: Login, Give permission to the other admins, Logout.
+In Permission Admin diagram (Figure 5) explains the operations of Permission Admin can perform in the application. Permission Admin can perform the following functions: Login, Give permission to the other admins, Logout.
 
 **Initial Step-By-Step Description:**
 
