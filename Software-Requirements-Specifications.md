@@ -259,42 +259,7 @@ Member diagram (Figure 1) explains the basic operations which is related to the 
 
 7. Member can logout from the application.
 
-### 3.2.2 Visitor Use Case
-
-Use Case:
-* 	View the news
-* 	View the announcements
-* 	Send a request to upload their CV
-* 	View limited information of the members
-
-
-
-**Diagram:**
-
-![](https://user-images.githubusercontent.com/56334453/101200441-58937900-3677-11eb-9d67-2fee540681da.png)
- 
-_Figure 2 Visitor Use Case_
-
-**Brief Description:**
-
-Visitor diagram (Figure 2) explains the basic operations which are related to operations that the visitor and CV Admin can perform. The visitor can view the news, announcements, and the limited information of the members. Apart from these, visitors can also send a request to upload their CVs. CV Admin can approve the sent CV or not.
-
-**Initial Step by Step Description:**
-
-1. The visitor enters the application without login.
-
-2. CV Administrator enters the system with a password.
-
-      2.1 If the password is incorrect, the administrator should re-login.
-
-3. Visitors can view the news, announcements, and the limited information of the members.
-
-4. Visitor sends a request to upload their CV.
-
-5. Admin checks the CV Bank and approves the request sent by the visitor or not.
-
-
-### 3.2.3 CV Administrator
+### 3.2.2 CV Administrator
 
 Use Case:
 * 	Login
@@ -328,7 +293,7 @@ CV Administrator diagram (Figure 3) explains the basic operations which is relat
 4. CV Administrator can logout from the account application.
 
 
-### 3.2.4 Advertisement Administrator
+### 3.2.3 Advertisement Administrator
 
 Use Case:
 * 	Login
@@ -361,7 +326,7 @@ Advertisement Administrator diagram (Figure 4) explains the basic operations whi
 4. Advertisement administrator can logout from the account application.
 
 
-### 3.2.5 Membership Administrator
+### 3.2.4 Membership Administrator
 
 Use Case:
 * 	Login
@@ -395,7 +360,7 @@ In Membership Admin diagram (Figure 5) explains the operations of Membership Adm
 6. If Membership Admin selects Logout, they exit from the system.
 
 
-### 3.2.6 Permission Administrator
+### 3.2.5 Permission Administrator
 
 Use Case:
 * Login
@@ -430,8 +395,9 @@ Login will not be very fast in terms of security.
 
 ## 3.4 Security Requirements
 
-The limited number of women will be a member of the application. The woman who is not a member of the Board or admin will be able to see the announcements, news, and limited profile of the members as a visitor. 
-With Cognito Services, the user will be given a role or authority.
+The limited number of women will be a member of the application. Only the members of the Board can use the application. 
+
+With Cognito Services, the user will be given a role or authority.  
   
 ## 3.5 Design Constraints 
 
@@ -450,7 +416,7 @@ The application is planned to be working for a long time.
 
 ### 3.6.3 Adaptability
 
-Ankara will become the pilot area (with around 400 members), then the mobile app will start accepting members from all 81 cities of Turkey. Therefore, it is important the project can be maintained and updated. 
+The application is going to be launched in all 81 cities at the same time. Depending on the success rate of the mobile application in Turkey, it is also planned to launch in foreign countries. Therefore, it is important that project can be maintained and updated efficiently. 
 
 ### 3.6.4 Reliability
 
