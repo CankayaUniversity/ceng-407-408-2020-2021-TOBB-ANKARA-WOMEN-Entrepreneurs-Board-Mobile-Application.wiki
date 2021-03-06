@@ -32,11 +32,10 @@
 * * * [3.1.4 Communication Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#314-communication-interfaces)	
 * * [3.2 Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#32-functional-requirements)	
 * * * [3.2.1 Member Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#321-member-use-case)	
-* * * [3.2.2 Visitor Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#322-visitor-use-case)
-* * * [3.2.3 CV Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#323-cv-administrator)	
-* * * [3.2.4 Advertisement Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#324-advertisement-administrator)	
-* * * [3.2.5 Membership Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#325-membership-administrator)	
-* * * [3.2.6 Permission Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#326-permission-administrator)	
+* * * [3.2.2 CV Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#322-cv-administrator)	
+* * * [3.2.3 Advertisement Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#323-advertisement-administrator)	
+* * * [3.2.4 Membership Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#324-membership-administrator)	
+* * * [3.2.5 Permission Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#325-permission-administrator)	
 * * [3.3 Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#33-performance-requirements)	
 * * [3.4 Security Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#34-security-requirements)	
 * * [3.5 Design Constraints](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#35-design-constraints)	
@@ -205,8 +204,14 @@ This application will have a serverless backend architecture and it will be clou
 
 ### 3.1.3 Software Interfaces
 
-Cognito will be used to identify the members’ ID. Authentication and validation of the IDs will be handled in Cognito. Members will also be able to log in with a Google or a Facebook account.
-RDS and/or DynamoDB will be used. 
+AWS Lambda will be used in order to have a serverless backend. 
+
+API Gateway will be used to access backend.  
+
+Cognito will be used to identify the members’ ID. Authentication and validation of the IDs will be handled in Cognito. Members will also be able to log in with a Google or a Facebook account. 
+
+For database, DynamoDB will be used. 
+
 S3 will be used for file saving. It is open to the internet, free up to 1TB.
 
 ### 3.1.4 Communication Interfaces
@@ -228,36 +233,32 @@ Use Case:
 
 **Diagram:**
 
-![](https://user-images.githubusercontent.com/56334453/101199914-a5c31b00-3676-11eb-9482-a7af85d41409.jpg)
+![](https://user-images.githubusercontent.com/56334453/110218206-67cdd100-7ec9-11eb-9ecb-f5057b1653bb.jpg)
 
  _Figure 1 Member Use Case_
 
 **Brief Description:**
 
-Member diagram (Figure 1) explains the basic operations which is related to the operations that member can perform. Member and admins are able to perform the following functions: Login and Logout. Apart from these, member can create a profile which will function as their CV and limit who can see their personal information, view the news, announcements, and projects on their feed, check the uploaded CVs on the CV Bank page, save their appointments on the calendar page and talk with other members both in private and in a group.
+Member diagram (Figure 1) explains the basic operations which are related to the operations that member can perform. Member and admins can perform the following functions: Log in and Logout. Apart from these, the member can create a profile which will function as their CV and limit who can see their personal information, view the news, announcements, and projects on their feed, upload and check the CVs on the CV Bank page, and talk with other members both in private and in a group.
 
 
 **Initial Step by Step Description:**
 
-1. If Membership Administrator approved the registration of the member, they can log in to the application using their Google or Facebook account or by entering their e-mail and password correctly. 
+1. If the Membership Administrator approved the registration of the member, they can log in to the application using their Google or Facebook account or by entering their e-mail and password correctly.  
 
-     1.1 If not, the application must warn them with an assisting message and member should re-login.
+    1.1 If not, the application must warn them with an assisting message, and the member should re-login. 
 
-2. When logged in successfully, the feed page will welcome the member. In this page, member can view the announcements, news and projects.
+2. When logged in successfully, the feed page will welcome the member. On this page, the member can view the announcements, news, and projects. 
 
-3. If member logs in to the application for the first time, they can create a profile by opening the Profile page. Member can limit who can see their information such as public, private, and only for members. Member’s profile will also function as the member’s CV. Member can also edit their profile page.
+3. If a member logs in to the application for the first time, they can create a profile by opening the Profile page. Member can limit who can see their information such as public, private, and only for members. Member’s profile will also function as the member’s CV. Members can also edit their profile page. 
 
-4. If member opens the CV Bank, they can view the approved CVs by the CV administrator. 
+4. If a member opens the CV Bank, they can upload other people CVs and view the approved CVs by the CV administrator. 
 
-     4.1 If no CV is approved by the CV Administrator, the page will be blank.
+  4.1 If no CV is approved by the CV Administrator, the page will be blank. 
 
-5. If the member opens the calendar page, they can save their appointments to the calendar. If the appointment/meeting to be saved by the member overlaps with another saved appointment/meeting, the application must show them an assisting error message. 
+5. If a member creates a group chat with the members they choose, they can talk with each other. By clicking the icon of the members, a member can view other members' profiles. 
 
-     5.1 If there are no other errors, the application must save that appointment/meeting correctly.
-
-6. If member creates a group chat with the members they choose, they can talk with each other. By clicking the icon of the members, member can view other members profiles.
-
-7. Member can logout from the application.
+6. Members can logout from the application. 
 
 ### 3.2.2 CV Administrator
 
@@ -272,7 +273,7 @@ Use Case:
 
  ![](https://user-images.githubusercontent.com/56334453/101992625-d8e45a80-3cc5-11eb-986b-f7e31fa4b61a.png)
 
- _Figure 3 CV Administrator Use Case_
+ _Figure 2 CV Administrator Use Case_
 
 **Brief Description:**
 
@@ -305,7 +306,7 @@ Use Case:
  
 ![](https://user-images.githubusercontent.com/56334453/101992623-d6820080-3cc5-11eb-9146-de070d23d75f.png)
 
-_Figure 4 Advertisement AdministratorUse Case_
+_Figure 3 Advertisement AdministratorUse Case_
 
 
 **Brief Description:**
@@ -338,7 +339,7 @@ Use Case:
 
 ![](https://user-images.githubusercontent.com/56334453/102123179-a5393a00-3e57-11eb-98b4-68a7d70c9aca.jpeg) 
 
-_Figure 5 Membership Administrator Use Case_
+_Figure 4 Membership Administrator Use Case_
 
 **Brief Description:**
 In Membership Admin diagram (Figure 5) explains the operations of Membership Admin can perform in the application. Membership Admin can perform the following functions: Login, Check the request form for the member, Approve the request to give a role to a member and Logout.
@@ -371,7 +372,7 @@ Use Case:
 
 ![](https://user-images.githubusercontent.com/56334453/102123184-a79b9400-3e57-11eb-8d40-e0c9bed7941e.jpeg)
  
-_Figure 6 Permission Administrator Use Case_
+_Figure 5 Permission Administrator Use Case_
 
 **Brief Description:**
 In Permission Admin diagram (Figure 6) explains the operations of Permission Admin can perform in the application. Permission Admin can perform the following functions: Login, Give permission to the other admins, Logout.
@@ -389,8 +390,10 @@ In Permission Admin diagram (Figure 6) explains the operations of Permission Adm
 
 ## 3.3 Performance Requirements
 
-The number of instant users in the application will be between 5 and 10 users for now. It will be able to respond to an average of 60 requests per minute.
-In-page transitions within the application will be created in a manner not exceeding 3 seconds.
+The application will be able to respond to an average of 60 requests per minute. 
+
+In-page transitions within the application will be created in a manner not exceeding 3 seconds. 
+
 Login will not be very fast in terms of security.
 
 ## 3.4 Security Requirements
