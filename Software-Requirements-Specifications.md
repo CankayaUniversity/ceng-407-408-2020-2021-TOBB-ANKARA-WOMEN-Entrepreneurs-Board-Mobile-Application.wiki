@@ -53,11 +53,10 @@
 ### List of Figures
 
 *  Figure 1 Member Use Case Diagram
-*  Figure 2 Visitor Use Case Diagram
-*  Figure 3 CV Administrator Use Case Diagram
-*  Figure 4 Advertisement Administrator Use Case Diagram
-*  Figure 5 Membership Administrator Use Case Diagram
-*  Figure 6 Permission Administrator Use Case Diagram
+*  Figure 2 CV Administrator Use Case Diagram
+*  Figure 3 Advertisement Administrator Use Case Diagram
+*  Figure 4 Membership Administrator Use Case Diagram
+*  Figure 5 Permission Administrator Use Case Diagram
 
 
 
@@ -80,13 +79,13 @@
 
 ## 1.1 Purpose
 
-In this document, the technical description of all software requirements of the TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is provided.  
+In this document, the technical description of all software requirements of the W-COOP - TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is provided.  
 This document will explain the specific requirements, user characteristics, product functions and constraints of the application.
 
 
 ## 1.2 Scope of the Project
 
-TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is a project for women in the TOBB Ankara Women Entrepreneurs Board to get to know each other, communicate, and open up.
+W-COOP - TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is a project for women in the TOBB Ankara Women Entrepreneurs Board to get to know each other, communicate, and open up.
    This application:
 -	Allows Board members to register to the application, create a profile which will function like their CV, limit who can see their personal information, view the news, announcements, and projects on their feed, view the uploaded CVs on the CV Bank, save their appointments on the calendar and exchange their ideas simultaneously with other members both in private and in a group.
 -	Allows visitors to see the limited information of the Board members, view the news and the announcements, and request to upload their CV.
@@ -96,6 +95,7 @@ TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is a project for women 
 
 ## 1.3 Definitions, Abbreviations, Acronyms
 
+* W-COOP: Women Cooperation 
 * TOBB: Türkiye Odalar ve Borsalar Birliği
 * IEEE: Institute of Electrics & Electronics Engineering
 * iOS: iPhone Operating System
@@ -122,7 +122,7 @@ Section 2.0 of the SRS gives a general description of the TOBB ANKARA WOMEN Entr
 
 # 2. Overall Description
 
-This part describes the overall features that affect the TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application and its requirements. To be comprehensible, this section of the document presents a background for the prerequisites. Section 3 of the SRS contains a specific definition.
+This part describes the overall features that affect the W-COOP - TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application and its requirements. To be comprehensible, this section of the document presents a background for the prerequisites. Section 3 of the SRS contains a specific definition.
 
 
 ## 2.1 Product Perspective
@@ -133,7 +133,7 @@ SpringBoot, Micronaut, GraalVM can be used as needed in the development of the s
 
 ###  2.1.2 User Interfaces
 
-The language of the required user interfaces will be in Turkish.
+The language of the required user interfaces will be in Turkish. There will also be language support in English. 
 
 ### 2.1.3 Hardware Interfaces
 
@@ -167,20 +167,15 @@ Admins will access the application with their e-mail and password. The e-mails w
 ### 2.3.1 Members
 
 *  Member must be a member of the TOBB Women Entrepreneurs Board.
-*  Member must read and understand Turkish language.
+*  Member must read and understand the Turkish or English language.
 *  Member must have the basic knowledge of how to use a mobile application.  
              
 ### 2.3.2 Administrators
 
 *  Admin must be an individual selected by the TOBB Women Entrepreneurs Board.
-*  Admin must read and understand Turkish language.
+*  Admin must read and understand the Turkish or English language. 
 *  Admin must have the general knowledge of how to use a mobile application. 
 
-### 2.3.3. Visitors
-
-*  Visitor can be any individual.
-*  Visitor must read and understand Turkish language.
-*  Visitor must know how to use a computer.
 
 ## 2.4 Constraints
 
@@ -192,7 +187,7 @@ Every user of this application must have the appropriate software and hardware c
 
 ## 2.6 Apportioning of Requirements
 
-Ankara will become the pilot area (with around 300 members), then the mobile app will start accepting members from all 81 cities of Turkey. Therefore, it is important the project can be maintained and updated efficiently. 
+The application is going to be launched in all 81 cities at the same time. Depending on the success rate of the mobile application in Turkey, it is also planned to launch in foreign countries. Therefore, it is important that project can be maintained and updated efficiently.  
 It is planning to have an advertisement area in the application. Advertisements will go through filtering by Advertisement Admin before shared on the application.
 
 
@@ -223,13 +218,13 @@ Since all of the above software interfaces are components that will run outside 
 ### 3.2.1 Member Use Case
 
 Use Case:
-*  Login
-*  Create a profile
-*  View the feed
-*  View the CV Bank
-*  Save appointments to calendar
-*  Talk with other members
-*  Logout
+* Login 
+* Create a profile 
+* View the feed 
+* Upload CV to the CV Bank 
+* View the CV Bank 
+* Talk with other members 
+* Logout 
 
 **Diagram:**
 
