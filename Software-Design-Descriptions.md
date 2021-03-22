@@ -137,6 +137,7 @@ This SDD document contains complete descriptions and features of this applicatio
 * AWEB: Ankara Women Entrepreneurs Board
 * SDD: Software Design Descriptions
 * CV: Curriculum Vitae
+* DB: Database
 * IEEE: Institute of Electrics and Electronics Engineering
 * UML: Unified Modeling Language
 * SRS: Software Requirements Specifications
@@ -163,16 +164,15 @@ Section 2.0 of this SDD document gives a general design description of the desig
 
 ### 2.1.1 Class Diagram
 
-![](https://user-images.githubusercontent.com/54441589/103032238-9b5ab980-4570-11eb-868a-03c536b8946e.png)
+![](https://user-images.githubusercontent.com/54441589/112055682-352e0480-8b68-11eb-81b4-22890f8c4063.jpg)
 
 _Figure 1 Class Diagram of the Application_
 
-Figure 1 shows connections between the entities in the application. Main class is the User class. With the roleId variable, each user will have different authentication and one user may have more than one role.
+Figure 1 shows connections between the entities in the application. Main class is the User class. With the roleId variable, each user will have different authentication and one user may have more than one role. 
 
 Roles are defined in the Role class. It is responsible for the connections to the Advertisement, CV, UserRoles, and RegisterForm classes which will only be used by the respective admins. Advertisement Admin will use the Advertisement class, CV Admin will use the CV class, Permission Admin will use the UserRoles class Membership Admin will use the RegisterForm class. 
 
-Hobbies, Competences, Languages, Projects and Certificates classes are for the profile of the user. News class is for the Feed page. All these classes have a compostion relationship with the User class. If there is no User class, there will be none of them. They exist together.
-
+Hobbies, Competences, Languages, Projects and Certificates classes are for the profile of the user. News class is for the Feed page. All these classes have a composition relationship with the User class. If there is no User class, there will be none of them. They exist together.
 The Group class is for created chat rooms. This class uses GroupMembers and GroupMessages classes.
 
 ## 2.2 Design Elements
@@ -898,8 +898,12 @@ _Figure 32 Permission Administrator Sequence Diagram_
 
 # 7.Database Design
 
-![](https://user-images.githubusercontent.com/54441589/103033138-d65dec80-4572-11eb-8136-20a2dc90689d.png)
+![](https://user-images.githubusercontent.com/54441589/112055694-39f2b880-8b68-11eb-95f8-81337d737f70.png)
 
 _Figure 33 Database Design of the Application_
 
-Figure 33 shows the database design of the application. News, Hobbies, Competences, Languages, Certificates, Projects, Group, GroupMembers and GroupMessages are referenced to the User table with userId key. User, AdvertisementRequests, RegisterForms and UserRoles tables are referenced to the Roles table with the roleId key. GroupMembers and GroupMessages tables are referenced to the Group table with the groupId key.
+Figure 33 shows the database design of the application. The keys of the tables are shown using key symbol. First key is the Hash key, which is the partititon key. Second key is the Range key which will be used to sort the items. 
+
+News, Hobbies, Competences, Languages, Certificates, Projects, Group, GroupMembers and GroupMessages are referenced to the User table with userId key. User, AdvertisementRequests, RegisterForms and UserRoles tables are referenced to the Roles table with the roleId key. GroupMembers and GroupMessages tables are referenced to the Group table with the groupId key. 
+
+The relations are shown in the database design in order to be more understandable but in DynamoDB, there is no relation.
