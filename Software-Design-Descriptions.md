@@ -141,6 +141,7 @@ This SDD document contains complete descriptions and features of this applicatio
 * IEEE: Institute of Electrics and Electronics Engineering
 * UML: Unified Modeling Language
 * SRS: Software Requirements Specifications
+* URL: Uniform Resource Locator
 
 ## 1.4 References
 
@@ -164,16 +165,18 @@ Section 2.0 of this SDD document gives a general design description of the desig
 
 ### 2.1.1 Class Diagram
 
-![](https://user-images.githubusercontent.com/54441589/112055682-352e0480-8b68-11eb-81b4-22890f8c4063.jpg)
+![](https://user-images.githubusercontent.com/54441589/112747591-05935800-8fbf-11eb-839c-d2f577ccfb90.png)
 
 _Figure 1 Class Diagram of the Application_
 
-Figure 1 shows connections between the entities in the application. Main class is the User class. With the roleId variable, each user will have different authentication and one user may have more than one role. 
+Figure 1 shows connections between the entities in the application. Main class is the User class. With the roleId variable, each user will have different authentication and one user may have more than one role.  
+ 
+Roles are defined in the Role class. It is responsible for the connections to the Group, Meeting, UserRoles, and RegisterForm classes which will only be used by the respective admins. Meeting Admin will use the News class, Group Admin will use the Group class, Permission Admin will use the UserRoles class Membership Admin will use the RegisterForm class. 
+ 
+Catalog class is for the profile of the user, stating their occupation. Catalog class will have a composition relationship with the User class. If there is no User class, there will be none of it. They exist together.
 
-Roles are defined in the Role class. It is responsible for the connections to the Advertisement, CV, UserRoles, and RegisterForm classes which will only be used by the respective admins. Advertisement Admin will use the Advertisement class, CV Admin will use the CV class, Permission Admin will use the UserRoles class Membership Admin will use the RegisterForm class. 
-
-Hobbies, Competences, Languages, Projects and Certificates classes are for the profile of the user. News class is for the Feed page. All these classes have a composition relationship with the User class. If there is no User class, there will be none of them. They exist together.
 The Group class is for created chat rooms. This class uses GroupMembers and GroupMessages classes.
+
 
 ## 2.2 Design Elements
 
@@ -327,61 +330,32 @@ Priority: High
 
 Assumptions: Member must be connected to the internet.
 
-### 2.2.7 View the CV Bank 
+### 2.2.7 View the Meetings 
 
-Summary: Members and all admins can view the CV Bank Page and see the uploaded CVs.
+Summary: Members and all admins can view the Calendar page and see the meetings.
 
 Actor: Member, All admins
 
-Trigger: CV Bank icon, Refresh
+Trigger: Calendar icon, Refresh
 
 Precondition: Member and all admins must log in to the application.
 
 Basic Sequence:
 
-1.	Member and all admins must open the CV Bank page by hitting the CV Bank icon.
-2.	Member and all admins can scroll down through the CV Bank page or search for certain CVs by entering keywords. If no CV is approved, the page will be blank. 
+1.	Member and all admins must open the Calendar page by hitting the Calendar icon.
+2.	Member and all admins can scroll down through the months on Calendar page and see the meetings belonging to the respective month.
 3.	By hitting the Refresh button, members and all admins can refresh the CV Bank page.
-4.	They can view the respective CV by hitting on it.
-5.	They can download the respective CV by hitting the Download CV button.
+4.	They can join the meeting hitting the URL of it.
 
 Exception: Database connection can be failed.
 
-Post Condition: After hitting the refresh button, the page will be refreshed. After hitting the Download button, selected CV will be downloaded.
-
+Post Condition: After hitting the refresh button, the page will be refreshed.
+ 
 Priority: Medium
 
 Assumptions: Member and all admins must be connected to the internet.
 
-### 2.2.8 Upload CV to the CV Bank 
-
-Summary: Member can upload other people’s CVs. 
-
-Actor: Member 
-
-Trigger: Upload CV icon, Upload button 
-
-Precondition: Member and all admins must log in to the application and open the CV Bank page. 
-
-Basic Sequence: 
-
-Member hits the Upload CV icon and upload the file with entering keywords. 
-
-After uploading the CV in the requested format, the visitor must click the Upload button. 
-
-Uploaded CV will appear on the CV Requests page of the CV Administrator to approve or not. 
-
-If the uploaded CV is approved, it will appear on the CV Bank Page of the application and visitor will be informed via e-mail. 
-
-Exception: Member can try to upload the file in the wrong format. 
-
-Post Condition: Uploaded CV will be sent to the CV Administrator. 
-
-Priority: Medium 
-
-Assumptions: Member must be connected to the internet. 
-
-### 2.2.9 View the chat panel
+### 2.2.8 View the chat panel
 
 Summary: Members and all admins can view the chat panel and communicate with other members.
 
@@ -394,8 +368,8 @@ Precondition: Member and all admins must log in to the application.
 Basic Sequence:
 
 1.	Member and all admins must open the chat panel.
-2.	On this page, members and all admins can view the conversations they had with other members.
-3.	Member and all admins can continue their conversation or send new messages.
+2.	On this page, members and all admins can view the chat groups that they belong.
+3.	Member and all admins can send messages to the chat groups.
 4.	Member and all admins can refresh the Chat Panel by hitting the Refresh button.
 
 Exception: Database connection can be failed.
@@ -406,32 +380,30 @@ Priority: Medium
 
 Assumptions: Member and all admins must be connected to the internet.
 
-### 2.2.10 Creating a chat room
+### 2.2.9 Creating a chat room
 
-Summary: Members and all admins can create a chat room to communicate with the other members.
+Summary: Group admin can create a chat group to communicate with the other members.
 
-Actor: Member, All admins
+Actor: Group admin
 
-Trigger: Create Room Button
+Trigger: Create Group Button
 
-Precondition: Member and all admins must log in to the application and open the chat panel.
+Precondition: Group admin must log in to the application and open the chat panel.
 
 Basic Sequence:
 
-1.	Member must hit the Create a Chat Room button.
-2.	Member and all admins can select members and admins that they want to communicate.
-3.	Member and all admins can enter a message and send it to the other members and admins in the room by hitting the Sent button.
-4.	Member and all admins can delete the selected messages from the chat room but the other members can still see the deleted messages.
+1.	Group admin must hit the Create a Chat Group button.	
+2.	After giving the chat group a name, they can create the chat group by hitting create button.
 
 Exception: Database connection can be failed.
 
-Post Condition: Created rooms will be seen on the chat panel.
+Post Condition: Created groups will be seen on the chat panel.
 
 Priority: Medium
 
-Assumptions: Member and all admins must be connected to the internet.
+Assumptions: Group admin must be connected to the internet.
 
-### 2.2.11 Logout
+### 2.2.10 Logout
 
 Summary: Member and all admins can logout from the application.
 
@@ -453,104 +425,217 @@ Priority: High
 
 Assumptions: Member and all admins must be connected to the internet.
 
+### 2.2.11 Add user to a chat group
 
-### 2.2.12 Check the CV requests
+Summary: Group admin can add user to the chat groups.
 
-Summary: The CV Administrator can check CV requests.
+Actor: Group admin
 
-Actor: CV Administrator
+Trigger: Plus button
 
-Trigger: Refresh button 
+Precondition: Group admin must log in to the application, open the chat room and a chat group.
 
-Precondition: CV Administrator must log in to the application. 
+Basic Sequence:	
 
-Basic Sequence:
-
-1.	CV Administrator must open the CV Request page.
-2.	By hitting the refresh button, CV Administrator can refresh the page. If there is no request, the page will be blank.
-3.	CV Administrator can scroll down through the CV Requests page.
-4.	CV Administrator can view the respective CV request by hitting on it.
+1.	Group admin must hit plus button.	
+2.	They can select users to add.
+3.	By hitting the add button, they can add the selected users.
 
 Exception: Database connection can be failed.
 
-Post Condition: After hitting the refresh button, the page will be refreshed. After hitting one of the CV requests, it will open.
+Post Condition: Selected users will be added to the chat group.
 
 Priority: Medium
 
-Assumptions: CV Administrator must be connected to the internet.
+Assumptions: Group admin must be connected to the internet.
 
-### 2.2.13 Approve/Decline the CV upload request
+### 2.2.12 Remove user from a chat group
 
-Summary: The CV Administrator can approve the CV upload request.
+Summary: Group admin can remove user from the chat groups.
 
-Actor: CV Administrator
+Actor: Group admin
 
-Trigger: Approve Button, Decline Button
+Trigger: Remove button
 
-Precondition: CV Administrator must log in to the application, open the CV Requests page, and view the respective CV.
+Precondition: Group admin must log in to the application, open the chat room and open a chat group.
 
 Basic Sequence:
 
-1.	The CV Administrator must hit the Approve button if they want to approve the respective CV request.
-2.	The CV Administrator must hit the Decline button if they want to decline the respective CV request.
+1.	Group admin must hit the respective user for remove operation.
+2.	They hit the remove button.
+3.	They hit the yes button on pop up.
 
 Exception: Database connection can be failed.
 
-Post Condition: Approved CV can be seen on the CV Bank page of the application. The declined CV will be discarded from the CV Requests page of the CV Administrator.
+Post Condition: Removed user will not receive any message from the respective group.
 
 Priority: Medium
 
-Assumptions: CV Administrator must be connected to the internet.
+Assumptions: Group admin must be connected to the internet.
 
-### 2.2.14 Check the advertisement requests
+### 2.2.13 Delete Chat Group
 
-Summary: Advertisement Administrator can check whether there are any advertisement requests or not.
+Summary: Group admin can delete chat groups.
 
-Actor: Advertisement Administrator
+Actor: Group admin
 
-Trigger: Refresh button
+Trigger: Delete Chat Group button
 
-Precondition: Advertisement Administrator must log in to the application.
+Precondition: Group admin must log in to the application, open the chat room and a chat group.
 
-Basic Sequence: 
+Basic Sequence:
 
-1.	Advertisement Administrator must open the Advertisement Requests page.
-2.	By hitting the Refresh button, the Advertisement Administrator can refresh the page. If there is no request, the page will be blank.
-3.	The Advertisement Administrator can scroll down through the Advertisement Requests page. 
-4.	The Advertisement Administrator can view the respective advertisement request by hitting on it.
-
-Exception: No exceptional scenarios.
-
-Post Condition: By hitting the Refresh button, the Advertisement Requests page will be refreshed.
-
-Priority: Low
-
-Assumptions: Advertisement Administrator must be connected to the internet.
-
-### 2.2.15 Approve/Decline the advertisement request
-
-Summary: Advertisement Administrator can approve or decline the appropriate advertisement on the Advertisement Requests page.
-
-Actor: Advertisement Administrator
-
-Trigger: Approve button, Decline button.
-
-Precondition: The Advertisement Administrator must log in to the application, open the Advertisement Requests page, and view the respective advertisement request.
-
-Basic Sequence: 
-
-1.	Advertisement Administrator must hit the Approve button if they want to approve the respective advertisement request.
-2.	Advertisement Administrator must hit the Decline button if they want to decline the respective advertisement request. 
+1.	Group admin must hit more options button.
+2.	They hit the delete Chat Group button.
+3.	They hit the yes button on pop up.
 
 Exception: Database connection can be failed.
 
-Post Condition: Approved advertisement can be seen in the various places on the application. Declined advertisements will be discarded from the Advertisement Requests page of the Advertisement Administrator.
+Post Condition: The chat group will be deleted.
 
-Priority: Low
+Priority: Medium
 
-Assumptions: Advertisement Administrator must be connected to the internet.
+Assumptions: Group admin must be connected to the internet.
 
-### 2.2.16 Check the request forms from member-to-be
+### 2.2.14 Add a Meeting
+
+Summary: Meeting admin can add meeting to the Calendar page.
+
+Actor: Meeting admin
+
+Trigger: Add Meeting button, Add button
+
+Precondition: Meeting admin must log in to the application and open the Calendar page.
+
+Basic Sequence:
+
+1.	Group admin must hit the Add Meeting button.
+2.	After filling the blanks, they hit the Add button.
+
+Exception: Database connection can be failed.
+
+Post Condition: Added meeting will be seen on Calendar page by other users.
+
+Priority: Medium
+
+Assumptions: Meeting admin must be connected to the internet.
+
+### 2.2.15 Edit the Meeting 
+
+Summary: Meeting admin can edit the meetings on the Calendar page.
+
+Actor: Meeting admin
+
+Trigger: Edit button
+
+Precondition: Meeting admin must log in to the application, open the Calendar page and a meeting.
+
+Basic Sequence:
+
+1.	Group admin must hit the Edit Meeting button.
+2.	After changing the information about meeting, they hit the Save button.
+
+Exception: Database connection can be failed.
+
+Post Condition: The meeting will be updated.
+
+Priority: Medium
+
+Assumptions: Meeting admin must be connected to the internet.
+
+### 2.2.16 Delete the Meeting
+
+Summary: Meeting admin can delete the meeting.
+
+Actor: Meeting admin
+
+Trigger: Delete Meeting button
+
+Precondition: Meeting admin must log in to the application, open the Calendar page and a meeting.
+
+Basic Sequence:
+
+1.	Meeting admin hits the Delete button.
+2.	They hit the yes button on pop up.
+
+Exception: Database connection can be failed.
+
+Post Condition: The meeting will be deleted.
+
+Priority: Medium
+
+Assumptions: Meeting admin must be connected to the internet.
+
+### 2.2.17 Add a News/Announcement
+
+Summary: Meeting admin can add news/announcement to the feed page.
+
+Actor: Meeting admin
+
+Trigger: Plus button, Share button
+
+Precondition: Meeting admin must log in to the application and open the Feed page.
+
+Basic Sequence:
+
+1.	Group admin must hit the Plus button.
+2.	After filling the blanks, they hit the Share button.
+
+Exception: Database connection can be failed.
+
+Post Condition: Added news/announcement will be seen on feed page by other users.
+
+Priority: Medium
+
+Assumptions: Meeting admin must be connected to the internet.
+
+### 2.2.18 Edit the News/Announcement 
+
+Summary: Meeting admin can edit the news/announcement on the feed page.
+
+Actor: Meeting admin
+
+Trigger: Edit button
+
+Precondition: Meeting admin must log in to the application, open the feed page and a news/announcement.
+
+Basic Sequence:
+
+1.	Group admin must hit the Edit button.
+2.	After changing the information about news/announcement, they hit the Save button.
+
+Exception: Database connection can be failed.
+
+Post Condition: The news/announcement will be updated.
+
+Priority: Medium
+
+Assumptions: Meeting admin must be connected to the internet.
+
+### 2.2.19 Delete the News/Announcement
+
+Summary: Meeting admin can delete the news/announcement.
+
+Actor: Meeting admin
+
+Trigger: Delete button
+
+Precondition: Meeting admin must log in to the application, open the feed page and a news/announcement.
+
+Basic Sequence:
+
+1.	They hit the Delete news/announcement button.
+2.	They hit the yes button on pop up.
+
+Exception: Database connection can be failed.
+
+Post Condition: The news/announcement will be deleted.
+
+Priority: Medium
+
+Assumptions: Meeting admin must be connected to the internet.
+
+### 2.2.20 Check the request forms from member-to-be
 
 Summary: The Membership Administrator can check the new requests if there are any membership requests or not.
 
@@ -559,6 +644,8 @@ Actor: Membership Administrator
 Trigger: Refresh Button
 
 Precondition:  Membership Admin must log in to the application.
+
+Basic Sequence:
 
 1.	Membership Administrator must open the Membership Requests page.
 2.	By hitting the Refresh button, the Membership Administrator can refresh the page. If there is no request, the page will be blank.
@@ -573,7 +660,7 @@ Priority: High
 
 Assumptions: The Membership Administrator must be connected to the internet.
 
-### 2.2.17 Approve/Decline the membership request
+### 2.2.21 Approve/Decline the membership request
 
 Summary: Membership Administrator can approve the request to give a role to a member if the member-to-be is a member of W-COOP.
 
@@ -596,7 +683,7 @@ Priority: High
 
 Assumptions: The Membership Administrator must be connected to the internet.
 
-### 2.2.18 List Roles
+### 2.2.22 List Roles
 
 Summary: Permission Administrator can list the roles given to the users.
 
@@ -621,7 +708,7 @@ Priority: High
 
 Assumptions: The Permission Administrator must be connected to the internet.
 
-### 2.2.19 Give/Take permissions to the users
+### 2.2.23 Give/Take permissions to the users
 
 Summary: Permission Administrator can give roles to the other users.
 
@@ -738,79 +825,61 @@ _Figure 8 Edit Profile Page of the Application_
 
 _Figure 9 Feed Page of the Application_
  
-#### 5.2.1.8 CV Bank Page
+#### 5.2.1.8 Calendar Page
 
-![](https://user-images.githubusercontent.com/54441589/103094446-90566680-460e-11eb-9cb0-79d18fa9025c.png)
+![](https://user-images.githubusercontent.com/54441589/112747696-aeda4e00-8fbf-11eb-9173-6fe6fc5dafdd.png)
 
-_Figure 10 CV Bank Page of the Application_
+_Figure 10 Calendar Page of the Application_
 
-#### 5.2.1.9 Chat Panel Page
+#### 5.2.1.9 Add Meeting Page
+
+![](https://user-images.githubusercontent.com/54441589/112747708-bac61000-8fbf-11eb-8e82-1d1cc8d3af33.jpg)
+
+_Figure 11 Add Meeting Page of the Application_
+
+#### 5.2.1.10 Edit Meeting Page
+
+![](https://user-images.githubusercontent.com/54441589/112747717-c87b9580-8fbf-11eb-94c1-e0dcada517b6.jpg)
+
+_Figure 12 Edit Meeting Page of the Application_
+
+#### 5.2.1.11 Chat Panel Page
 
 ![](https://user-images.githubusercontent.com/54441589/103094457-99dfce80-460e-11eb-84b7-0168196e8739.png)
 
-_Figure 11 Chat Panel Page of the Application_
+_Figure 13 Chat Panel Page of the Application_
 
-#### 5.2.1.10 Chat Room Page
+#### 5.2.1.12 Chat Room Page
 
 ![](https://user-images.githubusercontent.com/54441589/103032702-c72a6f00-4571-11eb-9a59-20d20211ac4a.png)
 
-_Figure 12 Chat Room Page of the Application_
+_Figure 14 Chat Room Page of the Application_
 
-#### 5.2.1.11 Upload CV Page
-
-![](https://user-images.githubusercontent.com/54441589/103032732-d6a9b800-4571-11eb-84cc-a1d99bfc653c.png)
-
-_Figure 13 Upload CV Page of the Application_
- 
-#### 5.2.1.12 CV Requests Page
-
-![](https://user-images.githubusercontent.com/54441589/103032763-e88b5b00-4571-11eb-917c-94efb591a286.png)
-
-_Figure 14 CV Requests Page of the Application_
- 
-#### 5.2.1.13 Approve/Decline CV Page
-
-![](https://user-images.githubusercontent.com/54441589/103094469-a6fcbd80-460e-11eb-90da-72e5d0467c51.png)
-
-_Figure 15 CV Approve/Decline CV Page of the Application_
-
-#### 5.2.1.14 Advertisement Requests Page
-
-![](https://user-images.githubusercontent.com/54441589/103094487-b419ac80-460e-11eb-838d-e9faf9e68754.jpg)
-
-_Figure 16 Advertisement Requests Page of the Application_
-
-#### 5.2.1.15 Approve/Decline Advertisement Request Page
-
-![](https://user-images.githubusercontent.com/54441589/103094502-c4ca2280-460e-11eb-9cb9-5bb2071d29ea.jpg)
-
-_Figure 17 Approve/Decline Advertisement Request Page of the Application_
-
-#### 5.2.1.16 Membership Requests Page
+#### 5.2.1.13 Membership Requests Page
 
 ![](https://user-images.githubusercontent.com/54441589/103094517-ceec2100-460e-11eb-81a3-10a080e1caeb.jpg)
 
-_Figure 18 Membership Requests Page of the Application_
+_Figure 15 Membership Requests Page of the Application_
 
-#### 5.2.1.17 Approve/Decline Membership Request Page
+#### 5.2.1.14 Approve/Decline Membership Request Page
 
 ![](https://user-images.githubusercontent.com/54441589/103094530-dca1a680-460e-11eb-9afc-c0be751da500.jpg)
 
-_Figure 19 Approve/Decline Membership Request Page of the Application_
+_Figure 16 Approve/Decline Membership Request Page of the Application_
 
-#### 5.2.1.18 Roles Page
+#### 5.2.1.15 Roles Page
 
 ![](https://user-images.githubusercontent.com/54441589/103094546-e9be9580-460e-11eb-9cc0-949c5684b95a.png)
 
-_Figure 20 Roles Page of the Application_
+_Figure 17 Roles Page of the Application_
 
-#### 5.2.1.19 Give/Take Role Page
+#### 5.2.1.16 Give/Take Role Page
 
 ![](https://user-images.githubusercontent.com/54441589/103094564-f9d67500-460e-11eb-96d5-781d96f44071.jpg)
 
-_Figure 21 Give/Take Role Page of the Application_
+_Figure 18 Give/Take Role Page of the Application_
 
-# 6.Process Design
+# 6. Process Design
 
 ## 6.1 Use Cases
 
@@ -818,34 +887,34 @@ Use cases for all users are in the sections below.
 
 ### 6.1.1 Member
 
-![](https://user-images.githubusercontent.com/54441589/110234008-165d2a80-7f39-11eb-90d4-6acf03f00ec8.jpg)
+![](https://user-images.githubusercontent.com/54441589/112747606-20fe6300-8fbf-11eb-9858-05bbb8bf140c.png)
 
-_Figure 22 Member Use Case Diagram_
+_Figure 19 Member Use Case Diagram_
 
    
-### 6.1.2 CV Administrator
+### 6.1.2 Group Administrator
  
-![](https://user-images.githubusercontent.com/54441589/103032878-2b4d3300-4572-11eb-8c83-9e1c2a592bb2.png)
+![](https://user-images.githubusercontent.com/54441589/112747618-2d82bb80-8fbf-11eb-953f-854b8dd855a5.png)
 
-_Figure 23 CV Administrator Use Case Diagram_
+_Figure 20 Group Administrator Use Case Diagram_
 
-### 6.1.3 Advertisement Administrator
+### 6.1.3 Meeting Administrator
  
-![](https://user-images.githubusercontent.com/54441589/103032894-356f3180-4572-11eb-9b07-eca3b1525e6b.png)
+![](https://user-images.githubusercontent.com/54441589/112747624-36738d00-8fbf-11eb-96af-f2a7c138db5d.png)
 
-_Figure 24 Advertisement Administrator Use Case Diagram_
+_Figure 21 Advertisement Administrator Use Case Diagram_
 
 ### 6.1.4 Membership Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103032918-428c2080-4572-11eb-970d-cc9a3fdec2d4.jpg)
 
-_Figure 25 Membership Administrator Use Case Diagram_
+_Figure 22 Membership Administrator Use Case Diagram_
  
 ### 6.1.5 Permission Administrator
  
 ![](https://user-images.githubusercontent.com/54441589/103032952-59327780-4572-11eb-8490-7dbcd5612b31.jpg)
 
-_Figure 26 Permission Administrator Use Case Diagram_
+_Figure 23 Permission Administrator Use Case Diagram_
 
 ## 6.2 Sequence Diagrams
 
@@ -855,55 +924,57 @@ Sequence diagrams for all users are in sections below.
 
 ![](https://user-images.githubusercontent.com/54441589/103032965-651e3980-4572-11eb-8a58-9577f5c73701.png)
 
-_Figure 27.1 Member Sequence Diagram_
+_Figure 24.1 Member Sequence Diagram_
  
 ![](https://user-images.githubusercontent.com/54441589/110234016-2a089100-7f39-11eb-98e7-6211f8116615.png)
 
-_Figure 27.2 Member Sequence Diagram (continued)_
+_Figure 24.2 Member Sequence Diagram (continued)_
 
 ![](https://user-images.githubusercontent.com/54441589/103033002-82eb9e80-4572-11eb-94db-a76194d84aa4.png)
 
-_Figure 27.3 Member Sequence Diagram (continued)_
+_Figure 24.3 Member Sequence Diagram (continued)_
 
 
-### 6.2.2 CV Administrator
+### 6.2.2 Group Administrator
  
 ![](https://user-images.githubusercontent.com/54441589/103033043-9ac32280-4572-11eb-8496-fcde513d9909.png)
 
-_Figure 28 CV Administrator Sequence Diagram_
+_Figure 25 Group Administrator Sequence Diagram_
 
-### 6.2.3 Advertisement Administrator
+### 6.2.3 Meeting Administrator
  
 ![](https://user-images.githubusercontent.com/54441589/103033068-a57db780-4572-11eb-954d-8da3cd981a74.png)
 
-_Figure 29 Advertisement Administrator Sequence Diagram_
+_Figure 26 Meeting Administrator Sequence Diagram_
 
 ### 6.2.4 Member-To-Be
  
 ![](https://user-images.githubusercontent.com/54441589/103033081-b0d0e300-4572-11eb-8795-4b8fa5a988a4.jpg)
 
-_Figure 30 Member-To-Be Sequence Diagram_
+_Figure 27 Member-To-Be Sequence Diagram_
 
 ### 6.2.5 Membership Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103033092-bb8b7800-4572-11eb-89f1-8cfccbb3f52c.jpg)
 
-_Figure 31 Membership Administrator Sequence Diagram_
+_Figure 28 Membership Administrator Sequence Diagram_
 
 ### 6.2.6 Permission Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103033121-cba35780-4572-11eb-958a-83a8d11e29ee.jpg)
 
-_Figure 32 Permission Administrator Sequence Diagram_
+_Figure 29 Permission Administrator Sequence Diagram_
 
 # 7.Database Design
 
-![](https://user-images.githubusercontent.com/54441589/112055694-39f2b880-8b68-11eb-95f8-81337d737f70.png)
+![](https://user-images.githubusercontent.com/54441589/112747634-44291280-8fbf-11eb-856e-dee09affaaa6.png)
 
-_Figure 33 Database Design of the Application_
+_Figure 30 Database Design of the Application_
 
-Figure 33 shows the database design of the application. The keys of the tables are shown using key symbol. First key is the Hash key, which is the partititon key. Second key is the Range key which will be used to sort the items. 
+Figure 30 shows the database design of the application. The keys of the tables are shown using key symbol. First key is the Hash key, which is the partition key. Second key is the Range key which will be used to sort the items.  
 
-News, Hobbies, Competences, Languages, Certificates, Projects, Group, GroupMembers and GroupMessages are referenced to the User table with userId key. User, AdvertisementRequests, RegisterForms and UserRoles tables are referenced to the Roles table with the roleId key. GroupMembers and GroupMessages tables are referenced to the Group table with the groupId key. 
 
+Catalog, GroupMembers and GroupMessages are referenced to the User table with userId key. User and UserRoles tables are referenced to the Roles table with the roleId key. GroupMembers and GroupMessages tables are referenced to the Group table with the groupId key. 
+ 
 The relations are shown in the database design in order to be more understandable but in DynamoDB, there is no relation.
+
