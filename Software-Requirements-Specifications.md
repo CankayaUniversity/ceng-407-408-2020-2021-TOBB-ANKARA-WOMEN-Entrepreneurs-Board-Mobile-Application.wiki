@@ -52,8 +52,8 @@
 ### List of Figures
 
 *  Figure 1 Member Use Case Diagram
-*  Figure 2 CV Administrator Use Case Diagram
-*  Figure 3 Advertisement Administrator Use Case Diagram
+*  Figure 2 Group Administrator Use Case Diagram
+*  Figure 3 Meeting Administrator Use Case Diagram
 *  Figure 4 Membership Administrator Use Case Diagram
 *  Figure 5 Permission Administrator Use Case Diagram
 
@@ -88,7 +88,7 @@ W-COOP - TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is a project f
 
 This application: 
 
-* Allows Board members to register to the application, create a profile which will function as their CV, limit who can see their personal information, view the news, announcements, and projects on their feed, upload other people’s CVs to the CV Bank page and view the uploaded CVs, and exchange their ideas simultaneously with other members both in private and in a group. 
+* Allows Board members to register to the application, create a profile which will function as their CV, limit who can see their personal information, view the news and announcements on their feed, view meetings on their calendar, and exchange their ideas simultaneously with other members both in private and in a group. 
 
 * Allows admins to perform operations according to their authorities. 
 
@@ -105,7 +105,7 @@ This application:
 * TLS: Transport Layer Security
 * AWS: Amazon Web Services
 * RDS: Relation Database Service
-* S3:  File Saving Platform
+* S3: Simple Storage Service 
 * API: Application Programming Interface
 
 
@@ -143,7 +143,7 @@ The users must have a mobile phone or tablet for using this application.
 
 ### 2.1.4 Software Interfaces
 
-Flutter will be used for the frontend. The application will be a hybrid one that will be able to run on both iOS and Android.  
+Ionic will be used for the frontend. The application will be a hybrid one that will be able to run on both iOS and Android.  
 
 ### 2.1.5 Communication Interfaces
 
@@ -175,7 +175,7 @@ Admins will access the application with their e-mail and password. The e-mails w
 ### 2.3.2 Administrators
 
 *  Admin must be an individual selected by the TOBB Women Entrepreneurs Board.
-*  Admin must read and understand the Turkish or English language. 
+*  Admin must read and understand the Turkish or English language.
 *  Admin must have the general knowledge of how to use a mobile application. 
 
 
@@ -190,7 +190,7 @@ Every user of this application must have the appropriate software and hardware c
 ## 2.6 Apportioning of Requirements
 
 The application is going to be launched in all 81 cities at the same time. Depending on the success rate of the mobile application in Turkey, it is also planned to launch in foreign countries. Therefore, it is important that project can be maintained and updated efficiently.  
-It is planning to have an advertisement area in the application. Advertisements will go through filtering by Advertisement Admin before shared on the application.
+
 
 
 # 3. Specific Requirements
@@ -228,9 +228,9 @@ Since all of the above software interfaces are components that will run outside 
 Use Case:
 * Login 
 * Create a profile 
+* Edit profile 
 * View the feed 
-* Upload CV to the CV Bank 
-* View the CV Bank 
+* View the meetings 
 * Talk with other members 
 * Logout 
 
@@ -242,7 +242,7 @@ Use Case:
 
 **Brief Description:**
 
-Member diagram (Figure 1) explains the basic operations which are related to the operations that member can perform. Member and admins can perform the following functions: Log in and Logout. Apart from these, the member can create a profile which will function as their CV and limit who can see their personal information, view the news, announcements, and projects on their feed, upload and check the CVs on the CV Bank page, and talk with other members both in private and in a group.
+Member diagram (Figure 1) explains the basic operations which are related to the operations that member can perform. Member and admins can perform the following functions: Log in and Logout. Apart from these, the member can create a profile which will function as their CV and limit who can see their personal information,  view the news and announcements on their feed, and meetings on their calendar page, and talk with other members both in private and in a chat group.
 
 
 **Initial Step by Step Description:**
@@ -253,81 +253,84 @@ Member diagram (Figure 1) explains the basic operations which are related to the
 
 2. When logged in successfully, the feed page will welcome the member. On this page, the member can view the announcements, news, and projects. 
 
-3. If a member logs in to the application for the first time, they can create a profile by opening the Profile page. Member can limit who can see their information such as public, private, and only for members. Member’s profile will also function as the member’s CV. Members can also edit their profile page. 
+3. If a member logs in to the application for the first time, they can create a profile by opening the Profile page. Member can limit who can see their information such as public, private, and only for members. Member’s profile will also function as the member’s CV. Members can upload catalogs to their profiles, stating the business they have been engaged. Members can also edit or delete their profile page.
 
-4. If a member opens the CV Bank, they can upload other people CVs and view the approved CVs by the CV administrator. 
+4. If a member creates a group chat with the members they choose, they can talk with each other. By clicking the icon of the members, a member can view other members' profiles. 
 
-  4.1 If no CV is approved by the CV Administrator, the page will be blank. 
+5. Members can view the meetings. 
 
-5. If a member creates a group chat with the members they choose, they can talk with each other. By clicking the icon of the members, a member can view other members' profiles. 
+6. Members can talk with each other in groups. 
 
-6. Members can logout from the application. 
+7. By clicking the icon of the members, a member can view other members' profiles. 
 
-### 3.2.2 CV Administrator
+8. Members can logout from the application. 
+
+### 3.2.2 Group Administrator
 
 Use Case:
 * 	Login
-* 	Check the CV Bank requests
-* 	Approved the CV Bank requests
+* 	Create group	 
+*       Add user to the group 
+*       Remove user from the group	 
+*       Delete group
 * 	Logout
 
 
 **Diagram:**
 
- ![](https://user-images.githubusercontent.com/56334453/101992625-d8e45a80-3cc5-11eb-986b-f7e31fa4b61a.png)
+ ![](https://user-images.githubusercontent.com/56334453/113521968-c1e3b400-95a5-11eb-8962-4d504a40ee03.png)
 
- _Figure 2 CV Administrator Use Case_
+ _Figure 2 Group Administrator Use Case_
 
 **Brief Description:**
 
-CV Administrator diagram (Figure 2) explains the basic operations which is related to the operations that CV Administrator can perform. When administrator enter the CV Administrator’s account, they can check the CV request pool page and administrator can select the CV’s which is compatible.
+Group Administrator diagram (Figure 2) explains the basic operations which are related to the operations that the Group Administrator can perform. When the administrator enters the meeting administrator’s account, they can create groups for users to talk, add users to the group, remove users from the group or delete the group.
 
 **Initial Step by Step Description:**
 
-1. CV Administrator enters the system with a password.
+1. Group Administrator enters the application with a password. 
 
       1.1 If the password is incorrect, the administrator should re-login.
 
-2. CV Administrator can open CV request pool page.
+2. Group Administrator can open the Groups page. 
 
-3. CV Administrator can approve CVs which in the CV request pool page.
+3. Group Administrator can create a new group. 
 
-      3.1 If the CV is not compatible, CV Administrator can delete it.
+4. Group Administrator can add users to or remove users from any group.	 
 
-4. CV Administrator can logout from the account application.
+5. Group Administrator can delete any group. 
 
 
-### 3.2.3 Advertisement Administrator
+### 3.2.3 Meeting Administrator
 
 Use Case:
 * 	Login
-* 	Check the advertisement requests
-* 	Approved the advertisement requests
+* 	Add a meeting/news/announcement	 
+*       Update the meeting /news/announcement	 
+*       Delete the meeting /news/announcement
 * 	Logout
 
 **Diagram:**
  
-![](https://user-images.githubusercontent.com/56334453/101992623-d6820080-3cc5-11eb-9146-de070d23d75f.png)
+![](https://user-images.githubusercontent.com/56334453/113521987-e475cd00-95a5-11eb-9dca-45a6fa7bf906.png)
 
-_Figure 3 Advertisement AdministratorUse Case_
+_Figure 3 Meeting Administrator Use Case_
 
 
 **Brief Description:**
 
-Advertisement Administrator diagram (Figure 3) explains the basic operations which is related to the operations that Advertisement Administrator can perform. When administrator enter the advertisement administrator’s account, they can check the advertisement request pool page and administrator can select the advertisement which is relevant.
+The Meeting Administrator diagram (Figure 3) explains the basic operations which are related to the operations that the Meeting Administrator can perform. When the administrator enters the meeting administrator’s account, they can add meeting information to the application. 
 
 **Initial Step by Step Description:**
-1. Advertisement Administrator enters the system with a password.
+1. Meeting Administrator enters the system with a password.
 
       1.1 If the password is incorrect, the administrator should re-login.
 
-2. Advertisement administrator can open advertisement request pool page.
+2. Meeting administrator can add meeting/news/announcement to the application. 
 
-3. Advertisement administrator can approve advertisements which in the advertisement request pool page.
+3. Meeting administrator can edit the meeting/news/announcement. 
 
-      3.1 If the advertisement is not compatible, advertisement administrator can delete it.
-
-4. Advertisement administrator can logout from the account application.
+4. Meeting administrator can delete the meeting/news/announcement. 
 
 
 ### 3.2.4 Membership Administrator
@@ -407,7 +410,7 @@ With Cognito Services, the user will be given a role or authority.
   
 ## 3.5 Design Constraints 
 
-This application is designed for a limited number of women members. It is planned to have an advertisement area in the application. Advertisements will go through filtering; one of the admins will check the relevance of the advertisements that will be shared on the application.
+This application is designed for a limited number of women members. 
 
 ## 3.6 Software System Attributes
 
