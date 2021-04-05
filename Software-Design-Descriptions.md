@@ -163,7 +163,7 @@ Section 2.0 of this SDD document gives a general design description of the desig
 
 ### 2.1.1 Class Diagram
 
-![](https://user-images.githubusercontent.com/54441589/112747591-05935800-8fbf-11eb-839c-d2f577ccfb90.png)
+![](https://user-images.githubusercontent.com/54441589/113587653-c789da00-9637-11eb-9803-1482771d2404.png)
 
 _Figure 1 Class Diagram of the Application_
 
@@ -935,13 +935,13 @@ _Figure 24.3 Member Sequence Diagram (continued)_
 
 ### 6.2.2 Group Administrator
  
-![](https://user-images.githubusercontent.com/54441589/103033043-9ac32280-4572-11eb-8496-fcde513d9909.png)
+![](https://user-images.githubusercontent.com/54441589/113587702-da9caa00-9637-11eb-8269-432dd9f614c7.png)
 
 _Figure 25 Group Administrator Sequence Diagram_
 
 ### 6.2.3 Meeting Administrator
  
-![](https://user-images.githubusercontent.com/54441589/103033068-a57db780-4572-11eb-954d-8da3cd981a74.png)
+![](https://user-images.githubusercontent.com/54441589/113587741-e5efd580-9637-11eb-954c-3f1610964eec.png)
 
 _Figure 26 Meeting Administrator Sequence Diagram_
 
@@ -965,14 +965,14 @@ _Figure 29 Permission Administrator Sequence Diagram_
 
 # 7.Database Design
 
-![](https://user-images.githubusercontent.com/54441589/112747634-44291280-8fbf-11eb-856e-dee09affaaa6.png)
+![](https://user-images.githubusercontent.com/54441589/113587784-f30cc480-9637-11eb-8176-3cb9fc3c806a.png)
 
 _Figure 30 Database Design of the Application_
 
-Figure 30 shows the database design of the application. The keys of the tables are shown using key symbol. First key is the Hash key, which is the partition key. Second key is the Range key which will be used to sort the items.  
-
+Figure 30 shows the database design of the application. The keys of the tables are shown using key symbol. First key is the Hash key, which is the partition key. Second key is the Range key which will be used to sort the items. Third keys are either global secondary index or local secondary index hash/range keys, which enables to write queries without using the original hash and range keys.
 
 Catalog, GroupMembers and GroupMessages are referenced to the User table with userId key. User and UserRoles tables are referenced to the Roles table with the roleId key. GroupMembers and GroupMessages tables are referenced to the Group table with the groupId key. 
- 
-The relations are shown in the database design in order to be more understandable but in DynamoDB, there is no relation.
 
+Deleted items will be hold in DeletedItems table. 
+
+In DynamoDB, there is no relation but in the database design above, the relations are shown in order to be more understandable.
