@@ -163,7 +163,7 @@ Section 2.0 of this SDD document gives a general design description of the desig
 
 ### 2.1.1 Class Diagram
 
-![](https://user-images.githubusercontent.com/54441589/113587653-c789da00-9637-11eb-9803-1482771d2404.png)
+![](https://user-images.githubusercontent.com/54441589/113760553-06df2600-971f-11eb-97fc-29d9bd6af200.png)
 
 _Figure 1 Class Diagram of the Application_
 
