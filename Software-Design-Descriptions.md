@@ -18,21 +18,15 @@
 * * * [2.2.6 Edit the profile](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#226-edit-the-profile)
 * * * [2.2.7 View the Meetings](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#227-view-the-meetings)
 * * * [2.2.8 View the chat panel](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#228-view-the-chat-panel)
-* * * [2.2.9 Creating a chat room](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#229-creating-a-chat-room)
-* * * [2.2.10 Logout](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2210-logout)
-* * * [2.2.11 Add user to a chat group](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2211-add-user-to-a-chat-group)
-* * * [2.2.12 Remove user from a chat group](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2212-remove-user-from-a-chat-group)
-* * * [2.2.13 Delete Chat Group](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2213-delete-chat-group)
-* * * [2.2.14 Add a Meeting](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2214-add-a-meeting)
-* * * [2.2.15 Edit the Meeting](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2215-edit-the-meeting)
-* * * [2.2.16 Delete the Meeting](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2216-delete-the-meeting)
-* * * [2.2.17 Add a News/Announcement](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2217-add-a-newsannouncement)
-* * * [2.2.18 Edit the News/Announcement](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2218-edit-the-newsannouncement)
-* * * [2.2.19 Delete the News/Announcement](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2219-delete-the-newsannouncement)
-* * * [2.2.20 Check the request forms from member-to-be](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2220-check-the-request-forms-from-member-to-be)
-* * * [2.2.21 Approve/Decline the membership request](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2221-approvedecline-the-membership-request)
-* * * [2.2.22 List Roles](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2222-list-roles)
-* * * [2.2.23 Give/Take permissions to the users](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2223-givetake-permissions-to-the-users)
+* * * [2.2.9 Logout](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#229-logout)
+* * * [2.2.10 Add a Meeting](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2210-add-a-meeting)
+* * * [2.2.11 Edit the Meeting](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2211-edit-the-meeting)
+* * * [2.2.12 Add a News](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2212-add-a-news)
+* * * [2.2.13 Edit the News](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2213-edit-the-news)
+* * * [2.2.14 Check the request forms from member-to-be](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2214-check-the-request-forms-from-member-to-be)
+* * * [2.2.15 Approve/Decline the membership request](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2215-approvedecline-the-membership-request)
+* * * [2.2.16 List Roles](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2216-list-roles)
+* * * [2.2.17 Give/Take permissions to the users](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#2217-givetake-permissions-to-the-users)
 * * [2.3 Tools Used](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#23-tools-used)
 * * [2.4 Constraints](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#24-constraints)
 * * [2.5 Assumptions and Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#25-assumptions-and-dependencies)
@@ -55,26 +49,21 @@
 * * * * [5.2.1.8 Calendar Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5218-calendar-page)
 * * * * [5.2.1.9 Add Meeting Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5219-add-meeting-page)
 * * * * [5.2.1.10 Edit Meeting Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52110-edit-meeting-page)
-* * * * [5.2.1.11 Chat Panel Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52111-chat-panel-page)
-* * * * [5.2.1.12 Chat Room Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52112-chat-room-page)
-* * * * [5.2.1.13 Membership Requests Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52113-membership-requests-page)
-* * * * [5.2.1.14 Approve/Decline Membership Request Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52114-approvedecline-membership-request-page)
-* * * * [5.2.1.15 Roles Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52115-roles-page)
-* * * * [5.2.1.16 Give/Take Role Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52116-givetake-role-page)
+* * * * [5.2.1.11 Chat Room Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52111-chat-room-page)
+* * * * [5.2.1.12 Membership Requests Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52112-membership-requests-page)
+* * * * [5.2.1.13 Approve/Decline Membership Request Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52113-approvedecline-membership-request-page)
+* * * * [5.2.1.14 Roles Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52114-roles-page)
+* * * * [5.2.1.15 Give/Take Role Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52115-givetake-role-page)
 * **[6.Process Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#6process-design)**
 * * [6.1 Use Cases](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#61-use-cases)
 * * * [6.1.1 Member](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#611-member)
-* * * [6.1.2 CV Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#612-cv-administrator)
-* * * [6.1.3 Advertisement Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#613-advertisement-administrator)
-* * * [6.1.4 Membership Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#614-membership-administrator)
-* * * [6.1.5 Permission Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#615-permission-administrator)
+* * * [6.1.2 Membership Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#612-membership-administrator)
+* * * [6.1.3 Permission Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#613-permission-administrator)
 * * [6.2 Sequence Diagrams](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#62-sequence-diagrams)
 * * * [6.2.1 Member](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#621-member)
-* * * [6.2.2 CV Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#622-cv-administrator)
-* * * [6.2.3 Advertisement Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#623-advertisement-administrator)
-* * * [6.2.4 Member-To-Be](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#624-member-to-be)
-* * * [6.2.5 Membership Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#625-membership-administrator)
-* * * [6.2.6 Permission Administator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#626-permission-administrator)
+* * * [6.2.2 Member-To-Be](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#622-member-to-be)
+* * * [6.2.3 Membership Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#623-membership-administrator)
+* * * [6.2.4 Permission Administator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#624-permission-administrator)
 * **[7.Database Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#7database-design)**
 
 
@@ -93,24 +82,19 @@
 * [Figure 10 Calendar Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5218-calendar-page)
 * [Figure 11 Add Meeting Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#5219-add-meeting-page)
 * [Figure 12 Edit Meeting Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52110-edit-meeting-page)
-* [Figure 13 Chat Panel Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52111-chat-panel-page)
-* [Figure 14 Chat Room Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52112-chat-room-page)
-* [Figure 15 Membership Requests Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52113-membership-requests-page)
-* [Figure 16 Approve/Decline Membership Request Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52114-approvedecline-membership-request-page)
-* [Figure 17 Roles Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52115-roles-page)
-* [Figure 18 Give/Take Role Page of the ApplicationFigure 18 Give/Take Role Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52116-givetake-role-page)
-* [Figure 19 Member Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#611-member)
-* [Figure 20 CV Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#612-cv-administrator)
-* [Figure 21 Advertisement Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#613-advertisement-administrator)
-* [Figure 22 Membership Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#614-membership-administrator)
-* [Figure 23 Permission Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#615-permission-administrator)
-* [Figure 24  Member Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#621-member)
-* [Figure 25 CV Administrator Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#622-cv-administrator) 
-* [Figure 26 Advertisement Administrator Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#623-advertisement-administrator)
-* [Figure 27 Member-To-Be Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#624-member-to-be)
-* [Figure 28 Membership Administrator Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#625-membership-administrator)
-* [Figure 29 Permission Administrator Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#626-permission-administrator)
-* [Figure 30 Database Design of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#7database-design)
+* [Figure 13 Chat Room Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52112-chat-room-page)
+* [Figure 14 Membership Requests Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52113-membership-requests-page)
+* [Figure 15 Approve/Decline Membership Request Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52114-approvedecline-membership-request-page)
+* [Figure 16 Roles Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52115-roles-page)
+* [Figure 17 Give/Take Role Page of the ApplicationFigure 18 Give/Take Role Page of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#52116-givetake-role-page)
+* [Figure 18 Member Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#611-member)
+* [Figure 19 Membership Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#614-membership-administrator)
+* [Figure 20 Permission Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#615-permission-administrator)
+* [Figure 21  Member Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#621-member)
+* [Figure 22 Member-To-Be Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#624-member-to-be)
+* [Figure 23 Membership Administrator Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#625-membership-administrator)
+* [Figure 24 Permission Administrator Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#626-permission-administrator)
+* [Figure 25 Database Design of the Application](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Design-Descriptions#7database-design)
 
 
 
@@ -169,8 +153,8 @@ _Figure 1 Class Diagram of the Application_
 
 Figure 1 shows connections between the entities in the application. Main class is the User class. With the roleId variable, each user will have different authentication and one user may have more than one role.  
  
-Roles are defined in the Role class. It is responsible for the connections to the Group, Meeting, UserRoles, and RegisterForm classes which will only be used by the respective admins. Meeting Admin will use the News class, Group Admin will use the Group class, Permission Admin will use the UserRoles class Membership Admin will use the RegisterForm class. 
- 
+Roles are defined in the Role class. It is responsible for the connections to the UserRoles, and RegisterForm classes which will only be used by the respective admins. Permission Admin will use the UserRoles class Membership Admin will use the RegisterForm class.  
+
 Catalog class is for the profile of the user, stating their occupation. Catalog class will have a composition relationship with the User class. If there is no User class, there will be none of it. They exist together.
 
 The Group class is for created chat rooms. This class uses GroupMembers and GroupMessages classes.
@@ -217,7 +201,7 @@ Basic Sequence:
 
 1.	Member and all admins shall open the application.
 2.	If the member and all admins did not log in before, the opening page will be the Login page.
-3.	Member and all admins shall log in to the application using their Google or Facebook account or by entering their e-mail and password.
+3.	Member and all admins shall log in to the application by entering their e-mail and password.
 4.	After the login operation, the member and all admins will be directed to the Create a Profile page if they are logging in for the first time. Further logins will direct them to the Feed page.
 
 Exception: Member and all admins can enter the wrong e-mail and password combination or wrong e-mail format.
@@ -378,29 +362,6 @@ Priority: Medium
 
 Assumptions: Member and all admins must be connected to the internet.
 
-### 2.2.9 Creating a chat room
-
-Summary: Group admin can create a chat group to communicate with the other members.
-
-Actor: Group admin
-
-Trigger: Create Group Button
-
-Precondition: Group admin must log in to the application and open the chat panel.
-
-Basic Sequence:
-
-1.	Group admin must hit the Create a Chat Group button.	
-2.	After giving the chat group a name, they can create the chat group by hitting create button.
-
-Exception: Database connection can be failed.
-
-Post Condition: Created groups will be seen on the chat panel.
-
-Priority: Medium
-
-Assumptions: Group admin must be connected to the internet.
-
 ### 2.2.10 Logout
 
 Summary: Member and all admins can logout from the application.
@@ -423,114 +384,42 @@ Priority: High
 
 Assumptions: Member and all admins must be connected to the internet.
 
-### 2.2.11 Add user to a chat group
+### 2.2.11 Add a Meeting
 
-Summary: Group admin can add user to the chat groups.
+Summary: Member can add meeting to the Calendar page.
 
-Actor: Group admin
-
-Trigger: Plus button
-
-Precondition: Group admin must log in to the application, open the chat room and a chat group.
-
-Basic Sequence:	
-
-1.	Group admin must hit plus button.	
-2.	They can select users to add.
-3.	By hitting the add button, they can add the selected users.
-
-Exception: Database connection can be failed.
-
-Post Condition: Selected users will be added to the chat group.
-
-Priority: Medium
-
-Assumptions: Group admin must be connected to the internet.
-
-### 2.2.12 Remove user from a chat group
-
-Summary: Group admin can remove user from the chat groups.
-
-Actor: Group admin
-
-Trigger: Remove button
-
-Precondition: Group admin must log in to the application, open the chat room and open a chat group.
-
-Basic Sequence:
-
-1.	Group admin must hit the respective user for remove operation.
-2.	They hit the remove button.
-3.	They hit the yes button on pop up.
-
-Exception: Database connection can be failed.
-
-Post Condition: Removed user will not receive any message from the respective group.
-
-Priority: Medium
-
-Assumptions: Group admin must be connected to the internet.
-
-### 2.2.13 Delete Chat Group
-
-Summary: Group admin can delete chat groups.
-
-Actor: Group admin
-
-Trigger: Delete Chat Group button
-
-Precondition: Group admin must log in to the application, open the chat room and a chat group.
-
-Basic Sequence:
-
-1.	Group admin must hit more options button.
-2.	They hit the delete Chat Group button.
-3.	They hit the yes button on pop up.
-
-Exception: Database connection can be failed.
-
-Post Condition: The chat group will be deleted.
-
-Priority: Medium
-
-Assumptions: Group admin must be connected to the internet.
-
-### 2.2.14 Add a Meeting
-
-Summary: Meeting admin can add meeting to the Calendar page.
-
-Actor: Meeting admin
+Actor: Member
 
 Trigger: Add Meeting button, Add button
 
-Precondition: Meeting admin must log in to the application and open the Calendar page.
+Precondition: Member must log in to the application and open the Calendar page.
 
 Basic Sequence:
 
-1.	Group admin must hit the Add Meeting button.
+1.	Member must hit the Add Meeting button.
 2.	After filling the blanks, they hit the Add button.
 
 Exception: Database connection can be failed.
 
-Post Condition: Added meeting will be seen on Calendar page by other users.
+Post Condition: Added meeting will be seen on Calendar page by the users.
 
 Priority: Medium
 
-Assumptions: Meeting admin must be connected to the internet.
+Assumptions: Member must be connected to the internet.
 
-### 2.2.15 Edit the Meeting 
+### 2.2.12 Edit the Meeting 
 
-Summary: Meeting admin can edit the meetings on the Calendar page.
+Summary: Member can edit the meetings on the Calendar page.
 
-Actor: Meeting admin
+Actor: Member
 
 Trigger: Edit button
 
-Precondition: Meeting admin must log in to the application, open the Calendar page and a meeting.
+Precondition: Member must log in to the application, open the Calendar page and a meeting.
 
 Basic Sequence:
 
-1.	Group admin must hit the Edit Meeting button.
+1.	Member must hit the Edit Meeting button.
 2.	After changing the information about meeting, they hit the Save button.
 
 Exception: Database connection can be failed.
@@ -539,101 +428,55 @@ Post Condition: The meeting will be updated.
 
 Priority: Medium
 
-Assumptions: Meeting admin must be connected to the internet.
+Assumptions: Member must be connected to the internet.
 
-### 2.2.16 Delete the Meeting
+### 2.2.13 Add a News
 
-Summary: Meeting admin can delete the meeting.
+Summary: Member can add news to the feed page.
 
-Actor: Meeting admin
-
-Trigger: Delete Meeting button
-
-Precondition: Meeting admin must log in to the application, open the Calendar page and a meeting.
-
-Basic Sequence:
-
-1.	Meeting admin hits the Delete button.
-2.	They hit the yes button on pop up.
-
-Exception: Database connection can be failed.
-
-Post Condition: The meeting will be deleted.
-
-Priority: Medium
-
-Assumptions: Meeting admin must be connected to the internet.
-
-### 2.2.17 Add a News/Announcement
-
-Summary: Meeting admin can add news/announcement to the feed page.
-
-Actor: Meeting admin
+Actor: Member
 
 Trigger: Plus button, Share button
 
-Precondition: Meeting admin must log in to the application and open the Feed page.
+Precondition: Member must log in to the application and open the Feed page.
 
 Basic Sequence:
 
-1.	Group admin must hit the Plus button.
+1.	Member must hit the Plus button.
 2.	After filling the blanks, they hit the Share button.
 
 Exception: Database connection can be failed.
 
-Post Condition: Added news/announcement will be seen on feed page by other users.
+Post Condition: Added news will be seen on feed page by other users.
 
 Priority: Medium
 
-Assumptions: Meeting admin must be connected to the internet.
+Assumptions: Member must be connected to the internet.
 
-### 2.2.18 Edit the News/Announcement 
+### 2.2.14 Edit the News
 
-Summary: Meeting admin can edit the news/announcement on the feed page.
+Summary: Member can edit the news on the feed page.
 
-Actor: Meeting admin
+Actor: Member
 
 Trigger: Edit button
 
-Precondition: Meeting admin must log in to the application, open the feed page and a news/announcement.
+Precondition: Member must log in to the application, open the feed page and a news.
 
 Basic Sequence:
 
-1.	Group admin must hit the Edit button.
-2.	After changing the information about news/announcement, they hit the Save button.
+1.	Member must hit the Edit button.
+2.	After changing the information about news, they hit the Save button.
 
 Exception: Database connection can be failed.
 
-Post Condition: The news/announcement will be updated.
+Post Condition: The news will be updated.
 
 Priority: Medium
 
-Assumptions: Meeting admin must be connected to the internet.
+Assumptions: Member must be connected to the internet.
 
-### 2.2.19 Delete the News/Announcement
-
-Summary: Meeting admin can delete the news/announcement.
-
-Actor: Meeting admin
-
-Trigger: Delete button
-
-Precondition: Meeting admin must log in to the application, open the feed page and a news/announcement.
-
-Basic Sequence:
-
-1.	They hit the Delete news/announcement button.
-2.	They hit the yes button on pop up.
-
-Exception: Database connection can be failed.
-
-Post Condition: The news/announcement will be deleted.
-
-Priority: Medium
-
-Assumptions: Meeting admin must be connected to the internet.
-
-### 2.2.20 Check the request forms from member-to-be
+### 2.2.15 Check the request forms from member-to-be
 
 Summary: The Membership Administrator can check the new requests if there are any membership requests or not.
 
@@ -658,7 +501,7 @@ Priority: High
 
 Assumptions: The Membership Administrator must be connected to the internet.
 
-### 2.2.21 Approve/Decline the membership request
+### 2.2.16 Approve/Decline the membership request
 
 Summary: Membership Administrator can approve the request to give a role to a member if the member-to-be is a member of W-COOP.
 
@@ -681,7 +524,7 @@ Priority: High
 
 Assumptions: The Membership Administrator must be connected to the internet.
 
-### 2.2.22 List Roles
+### 2.2.17 List Roles
 
 Summary: Permission Administrator can list the roles given to the users.
 
@@ -706,7 +549,7 @@ Priority: High
 
 Assumptions: The Permission Administrator must be connected to the internet.
 
-### 2.2.23 Give/Take permissions to the users
+### 2.2.18 Give/Take permissions to the users
 
 Summary: Permission Administrator can give roles to the other users.
 
@@ -734,7 +577,8 @@ Mockflow.com [2] is used for designing screen definitions in section 5.2, Dia 0.
 
 ## 2.4 Constraints
 
-Not only the software development team obeys the IEEE standard [1] [5] [6] for the software development process stated in the references section, but also there are rules, which manipulate the whole requirements process. CV upload operations should not take more than 10 seconds in terms of security.
+Not only the software development team obeys the IEEE standard [1] [5] [6] for the software development process stated in the references section, but also there are rules, which manipulate the whole requirements process. 
+
 In-page transitions within the application will be created in a manner not exceeding 3 seconds.
 
 The number of instant users in the application will be between 5 and 10 users for now. It will be able to respond to an average of 60 requests per minute.
@@ -755,7 +599,7 @@ _Figure 2 Architecture Design of the Application_
 
 W-COOP Mobile Application software will be designed according to the Figure 2. 
 
-The application will have a serverless backend and can be accessed from Android and iOS software-based devices. The database can hold at minimum 380 W-COOP members’ information which includes their personal, business information, and their CVs. 
+The application will have a serverless backend and can be accessed from Android and iOS software-based devices. The database can hold at minimum 380 W-COOP members’ information which includes their personal, and business information.
 
 ## 3.2 Hardware Architecture
 
@@ -841,41 +685,35 @@ _Figure 11 Add Meeting Page of the Application_
 
 _Figure 12 Edit Meeting Page of the Application_
 
-#### 5.2.1.11 Chat Panel Page
-
-![](https://user-images.githubusercontent.com/54441589/103094457-99dfce80-460e-11eb-84b7-0168196e8739.png)
-
-_Figure 13 Chat Panel Page of the Application_
-
-#### 5.2.1.12 Chat Room Page
+#### 5.2.1.11 Chat Room Page
 
 ![](https://user-images.githubusercontent.com/54441589/103032702-c72a6f00-4571-11eb-9a59-20d20211ac4a.png)
 
-_Figure 14 Chat Room Page of the Application_
+_Figure 13 Chat Room Page of the Application_
 
-#### 5.2.1.13 Membership Requests Page
+#### 5.2.1.12 Membership Requests Page
 
 ![](https://user-images.githubusercontent.com/54441589/103094517-ceec2100-460e-11eb-81a3-10a080e1caeb.jpg)
 
-_Figure 15 Membership Requests Page of the Application_
+_Figure 14 Membership Requests Page of the Application_
 
-#### 5.2.1.14 Approve/Decline Membership Request Page
+#### 5.2.1.13 Approve/Decline Membership Request Page
 
 ![](https://user-images.githubusercontent.com/54441589/103094530-dca1a680-460e-11eb-9afc-c0be751da500.jpg)
 
-_Figure 16 Approve/Decline Membership Request Page of the Application_
+_Figure 15 Approve/Decline Membership Request Page of the Application_
 
-#### 5.2.1.15 Roles Page
+#### 5.2.1.14 Roles Page
 
 ![](https://user-images.githubusercontent.com/54441589/103094546-e9be9580-460e-11eb-9cc0-949c5684b95a.png)
 
-_Figure 17 Roles Page of the Application_
+_Figure 16 Roles Page of the Application_
 
-#### 5.2.1.16 Give/Take Role Page
+#### 5.2.1.15 Give/Take Role Page
 
 ![](https://user-images.githubusercontent.com/54441589/103094564-f9d67500-460e-11eb-96d5-781d96f44071.jpg)
 
-_Figure 18 Give/Take Role Page of the Application_
+_Figure 17 Give/Take Role Page of the Application_
 
 # 6. Process Design
 
@@ -887,32 +725,19 @@ Use cases for all users are in the sections below.
 
 ![](https://user-images.githubusercontent.com/54441589/112747606-20fe6300-8fbf-11eb-9858-05bbb8bf140c.png)
 
-_Figure 19 Member Use Case Diagram_
+_Figure 18 Member Use Case Diagram_
 
-   
-### 6.1.2 Group Administrator
- 
-![](https://user-images.githubusercontent.com/54441589/112747618-2d82bb80-8fbf-11eb-953f-854b8dd855a5.png)
-
-_Figure 20 Group Administrator Use Case Diagram_
-
-### 6.1.3 Meeting Administrator
- 
-![](https://user-images.githubusercontent.com/54441589/112747624-36738d00-8fbf-11eb-96af-f2a7c138db5d.png)
-
-_Figure 21 Advertisement Administrator Use Case Diagram_
-
-### 6.1.4 Membership Administrator
+### 6.1.2 Membership Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103032918-428c2080-4572-11eb-970d-cc9a3fdec2d4.jpg)
 
-_Figure 22 Membership Administrator Use Case Diagram_
+_Figure 19 Membership Administrator Use Case Diagram_
  
-### 6.1.5 Permission Administrator
+### 6.1.3 Permission Administrator
  
 ![](https://user-images.githubusercontent.com/54441589/103032952-59327780-4572-11eb-8490-7dbcd5612b31.jpg)
 
-_Figure 23 Permission Administrator Use Case Diagram_
+_Figure 20 Permission Administrator Use Case Diagram_
 
 ## 6.2 Sequence Diagrams
 
@@ -922,54 +747,41 @@ Sequence diagrams for all users are in sections below.
 
 ![](https://user-images.githubusercontent.com/54441589/103032965-651e3980-4572-11eb-8a58-9577f5c73701.png)
 
-_Figure 24.1 Member Sequence Diagram_
+_Figure 21.1 Member Sequence Diagram_
  
 ![](https://user-images.githubusercontent.com/54441589/110234016-2a089100-7f39-11eb-98e7-6211f8116615.png)
 
-_Figure 24.2 Member Sequence Diagram (continued)_
+_Figure 21.2 Member Sequence Diagram (continued)_
 
 ![](https://user-images.githubusercontent.com/54441589/103033002-82eb9e80-4572-11eb-94db-a76194d84aa4.png)
 
-_Figure 24.3 Member Sequence Diagram (continued)_
+_Figure 21.3 Member Sequence Diagram (continued)_
 
-
-### 6.2.2 Group Administrator
- 
-![](https://user-images.githubusercontent.com/54441589/113587702-da9caa00-9637-11eb-8269-432dd9f614c7.png)
-
-_Figure 25 Group Administrator Sequence Diagram_
-
-### 6.2.3 Meeting Administrator
- 
-![](https://user-images.githubusercontent.com/54441589/113587741-e5efd580-9637-11eb-954c-3f1610964eec.png)
-
-_Figure 26 Meeting Administrator Sequence Diagram_
-
-### 6.2.4 Member-To-Be
+### 6.2.2 Member-To-Be
  
 ![](https://user-images.githubusercontent.com/54441589/103033081-b0d0e300-4572-11eb-8795-4b8fa5a988a4.jpg)
 
-_Figure 27 Member-To-Be Sequence Diagram_
+_Figure 22 Member-To-Be Sequence Diagram_
 
-### 6.2.5 Membership Administrator
+### 6.2.3 Membership Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103033092-bb8b7800-4572-11eb-89f1-8cfccbb3f52c.jpg)
 
-_Figure 28 Membership Administrator Sequence Diagram_
+_Figure 23 Membership Administrator Sequence Diagram_
 
-### 6.2.6 Permission Administrator
+### 6.2.4 Permission Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103033121-cba35780-4572-11eb-958a-83a8d11e29ee.jpg)
 
-_Figure 29 Permission Administrator Sequence Diagram_
+_Figure 24 Permission Administrator Sequence Diagram_
 
 # 7.Database Design
 
 ![](https://user-images.githubusercontent.com/54441589/113587784-f30cc480-9637-11eb-8176-3cb9fc3c806a.png)
 
-_Figure 30 Database Design of the Application_
+_Figure 25 Database Design of the Application_
 
-Figure 30 shows the database design of the application. The keys of the tables are shown using key symbol. First key is the Hash key, which is the partition key. Second key is the Range key which will be used to sort the items. Third keys are either global secondary index or local secondary index hash/range keys, which enables to write queries without using the original hash and range keys.
+Figure 25 shows the database design of the application. The keys of the tables are shown using key symbol. First key is the Hash key, which is the partition key. Second key is the Range key which will be used to sort the items. Third keys are either global secondary index or local secondary index hash/range keys, which enables to write queries without using the original hash and range keys.
 
 Catalog, GroupMembers and GroupMessages are referenced to the User table with userId key. User and UserRoles tables are referenced to the Roles table with the roleId key. GroupMembers and GroupMessages tables are referenced to the Group table with the groupId key. 
 
