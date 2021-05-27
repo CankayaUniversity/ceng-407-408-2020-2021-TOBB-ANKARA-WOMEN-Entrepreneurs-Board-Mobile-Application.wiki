@@ -362,7 +362,7 @@ Priority: Medium
 
 Assumptions: Member and all admins must be connected to the internet.
 
-### 2.2.10 Logout
+### 2.2.9 Logout
 
 Summary: Member and all admins can logout from the application.
 
@@ -384,7 +384,7 @@ Priority: High
 
 Assumptions: Member and all admins must be connected to the internet.
 
-### 2.2.11 Add a Meeting
+### 2.2.10 Add a Meeting
 
 Summary: Member can add meeting to the Calendar page.
 
@@ -407,7 +407,7 @@ Priority: Medium
 
 Assumptions: Member must be connected to the internet.
 
-### 2.2.12 Edit the Meeting 
+### 2.2.11 Edit the Meeting 
 
 Summary: Member can edit the meetings on the Calendar page.
 
@@ -430,7 +430,7 @@ Priority: Medium
 
 Assumptions: Member must be connected to the internet.
 
-### 2.2.13 Add a News
+### 2.2.12 Add a News
 
 Summary: Member can add news to the feed page.
 
@@ -453,7 +453,7 @@ Priority: Medium
 
 Assumptions: Member must be connected to the internet.
 
-### 2.2.14 Edit the News
+### 2.2.13 Edit the News
 
 Summary: Member can edit the news on the feed page.
 
@@ -476,7 +476,7 @@ Priority: Medium
 
 Assumptions: Member must be connected to the internet.
 
-### 2.2.15 Check the request forms from member-to-be
+### 2.2.14 Check the request forms from member-to-be
 
 Summary: The Membership Administrator can check the new requests if there are any membership requests or not.
 
@@ -501,7 +501,7 @@ Priority: High
 
 Assumptions: The Membership Administrator must be connected to the internet.
 
-### 2.2.16 Approve/Decline the membership request
+### 2.2.15 Approve/Decline the membership request
 
 Summary: Membership Administrator can approve the request to give a role to a member if the member-to-be is a member of W-COOP.
 
@@ -524,7 +524,7 @@ Priority: High
 
 Assumptions: The Membership Administrator must be connected to the internet.
 
-### 2.2.17 List Roles
+### 2.2.16 List Roles
 
 Summary: Permission Administrator can list the roles given to the users.
 
@@ -549,7 +549,7 @@ Priority: High
 
 Assumptions: The Permission Administrator must be connected to the internet.
 
-### 2.2.18 Give/Take permissions to the users
+### 2.2.17 Give/Take permissions to the users
 
 Summary: Permission Administrator can give roles to the other users.
 
