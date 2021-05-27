@@ -32,10 +32,8 @@
 * * * [3.1.4 Communication Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#314-communication-interfaces)	
 * * [3.2 Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#32-functional-requirements)	
 * * * [3.2.1 Member Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#321-member-use-case)	
-* * * [3.2.2 Group Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#322-group-administrator)	
-* * * [3.2.3 Meeting Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#323-meeting-administrator)	
-* * * [3.2.4 Membership Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#324-membership-administrator)	
-* * * [3.2.5 Permission Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#325-permission-administrator)	
+* * * [3.2.2 Membership Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#324-membership-administrator)	
+* * * [3.2.3 Permission Administrator](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#325-permission-administrator)	
 * * [3.3 Performance Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#33-performance-requirements)	
 * * [3.4 Security Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#34-security-requirements)	
 * * [3.5 Design Constraints](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-TOBB-ANKARA-WOMEN-Entrepreneurs-Board-Mobile-Application/wiki/Software-Requirements-Specifications#35-design-constraints)	
@@ -52,10 +50,8 @@
 ### List of Figures
 
 *  Figure 1 Member Use Case Diagram
-*  Figure 2 Group Administrator Use Case Diagram
-*  Figure 3 Meeting Administrator Use Case Diagram
-*  Figure 4 Membership Administrator Use Case Diagram
-*  Figure 5 Permission Administrator Use Case Diagram
+*  Figure 2 Membership Administrator Use Case Diagram
+*  Figure 3 Permission Administrator Use Case Diagram
 
 
 
@@ -88,7 +84,7 @@ W-COOP - TOBB ANKARA WOMEN Entrepreneurs Board Mobile Application is a project f
 
 This application: 
 
-* Allows Board members to register to the application, create a profile which will function as their CV, limit who can see their personal information, view the news and announcements on their feed, view meetings on their calendar, and exchange their ideas simultaneously with other members both in private and in a group. 
+* Allows Board members to register to the application, create a profile that will function as their CV, limit who can see their personal information, view the news and announcements on their feed, view meetings on their calendar, and exchange their ideas simultaneously with other members both in private and in a group. 
 
 * Allows admins to perform operations according to their authorities. 
 
@@ -105,7 +101,6 @@ This application:
 * TLS: Transport Layer Security
 * AWS: Amazon Web Services
 * RDS: Relation Database Service
-* S3: Simple Storage Service 
 * API: Application Programming Interface
 
 
@@ -152,13 +147,13 @@ WebSocket will be used if necessary.
 
 ### 2.1.6 Memory Constraints
 
-Our application has a serverless backend so there are no particular memory constraints. Constraints will be optimized after testing the application's performance requirements. If we need more CPUs from Amazon, it will increase the AWS Lambda’s memory.
+Our application has a serverless backend so there are no particular memory constraints. Constraints will be optimized after testing the application's performance requirements. If we need more CPUs from Amazon, it will increase AWS Lambda’s memory.
 
 ## 2.2 Product Functions
 
 ### 2.2.1 Member Access
 
-Members will access the application with their e-mail and password. The e-mails will be approved by character authorization acceptance. If any of the required information is entered wrong, the application will show them an assisting error message. Besides this, we planned to use Cognito Authentication thus, users will be able to link their accounts with 3rd party applications such as Google or Facebook.
+Members will access the application with their e-mail and password. The e-mails will be approved by character authorization acceptance. If any of the required information is entered wrong, the application will show them an assisting error message.
 
 ### 2.2.2 Administrator Access
 
@@ -211,11 +206,8 @@ AWS Lambda will be used in order to have a serverless backend.
 
 API Gateway will be used to access backend.  
 
-Cognito will be used to identify the members’ ID. Authentication and validation of the IDs will be handled in Cognito. Members will also be able to log in with a Google or a Facebook account. 
-
 For database, DynamoDB will be used. 
 
-S3 will be used for file saving. It is open to the internet, free up to 1TB.
 
 ### 3.1.4 Communication Interfaces
 
@@ -247,93 +239,23 @@ Member diagram (Figure 1) explains the basic operations which are related to the
 
 **Initial Step by Step Description:**
 
-1. If the Membership Administrator approved the registration of the member, they can log in to the application using their Google or Facebook account or by entering their e-mail and password correctly.  
+ 1.  If the Membership Administrator approved the registration of the member by entering their e-mail and password correctly.  
 
-    1.1 If not, the application must warn them with an assisting message, and the member should re-login. 
+        1.1 If not, the application must warn them with an assisting message, and the member should re-login. 
 
-2. When logged in successfully, the feed page will welcome the member. On this page, the member can view the announcements, news, and projects. 
+1.   When logged in successfully, the feed page will welcome the member. On this page, the member can view the announcements, news, and projects. 
 
-3. If a member logs in to the application for the first time, they can create a profile by opening the Profile page. Member can limit who can see their information such as public, private, and only for members. Member’s profile will also function as the member’s CV. Members can upload catalogs to their profiles, stating the business they have been engaged. Members can also edit or delete their profile page.
+1.   If a member logs in to the application for the first time, they can create a profile by opening the Profile page. Members can limit who can see their information such as public, private, and only for members. Member’s profile will also function as the member’s CV.
 
-4. If a member creates a group chat with the members they choose, they can talk with each other. By clicking the icon of the members, a member can view other members' profiles. 
+1.    Members can list, view, add and edit the meetings and news.
 
-5. Members can view the meetings. 
+1.   Members can talk with each other in groups. 
 
-6. Members can talk with each other in groups. 
+1.    By clicking the icon of the members, a member can view other members' profiles. 
 
-7. By clicking the icon of the members, a member can view other members' profiles. 
+1.   Members can logout from the application. 
 
-8. Members can logout from the application. 
-
-### 3.2.2 Group Administrator
-
-Use Case:
-* 	Login
-* 	Create group	 
-*       Add user to the group 
-*       Remove user from the group	 
-*       Delete group
-* 	Logout
-
-
-**Diagram:**
-
- ![](https://user-images.githubusercontent.com/56334453/113521968-c1e3b400-95a5-11eb-8962-4d504a40ee03.png)
-
- _Figure 2 Group Administrator Use Case_
-
-**Brief Description:**
-
-Group Administrator diagram (Figure 2) explains the basic operations which are related to the operations that the Group Administrator can perform. When the administrator enters the meeting administrator’s account, they can create groups for users to talk, add users to the group, remove users from the group or delete the group.
-
-**Initial Step by Step Description:**
-
-1. Group Administrator enters the application with a password. 
-
-      1.1 If the password is incorrect, the administrator should re-login.
-
-2. Group Administrator can open the Groups page. 
-
-3. Group Administrator can create a new group. 
-
-4. Group Administrator can add users to or remove users from any group.	 
-
-5. Group Administrator can delete any group. 
-
-
-### 3.2.3 Meeting Administrator
-
-Use Case:
-* 	Login
-* 	Add a meeting/news/announcement	 
-*       Update the meeting /news/announcement	 
-*       Delete the meeting /news/announcement
-* 	Logout
-
-**Diagram:**
- 
-![](https://user-images.githubusercontent.com/56334453/113521987-e475cd00-95a5-11eb-9dca-45a6fa7bf906.png)
-
-_Figure 3 Meeting Administrator Use Case_
-
-
-**Brief Description:**
-
-The Meeting Administrator diagram (Figure 3) explains the basic operations which are related to the operations that the Meeting Administrator can perform. When the administrator enters the meeting administrator’s account, they can add meeting information to the application. 
-
-**Initial Step by Step Description:**
-1. Meeting Administrator enters the system with a password.
-
-      1.1 If the password is incorrect, the administrator should re-login.
-
-2. Meeting administrator can add meeting/news/announcement to the application. 
-
-3. Meeting administrator can edit the meeting/news/announcement. 
-
-4. Meeting administrator can delete the meeting/news/announcement. 
-
-
-### 3.2.4 Membership Administrator
+### 3.2.2 Membership Administrator
 
 Use Case:
 * 	Login
@@ -345,7 +267,7 @@ Use Case:
 
 ![](https://user-images.githubusercontent.com/56334453/102123179-a5393a00-3e57-11eb-98b4-68a7d70c9aca.jpeg) 
 
-_Figure 4 Membership Administrator Use Case_
+_Figure 2 Membership Administrator Use Case_
 
 **Brief Description:**
 In Membership Admin diagram (Figure 4) explains the operations of Membership Admin can perform in the application. Membership Admin can perform the following functions: Login, Check the request form for the member, Approve the request to give a role to a member and Logout.
@@ -354,20 +276,20 @@ In Membership Admin diagram (Figure 4) explains the operations of Membership Adm
 
 1. If Membership Admin selects Login, they log into the system with their information (email/password).
 
-      1.1 If Membership admin enters wrong information, they need to re-login.
+      1.1 If the Membership admin enters the wrong information, they need to re-login.
 
-2. If Membership admin enters the application successfully, they check the application whether there is any request form from member.
+2. If the Membership admin enters the application successfully, they check the application whether there is any request form from the member.
 
 3. If Member-To-Be fills the request form, the form will appear on the Membership Admin’s page.
 
-4. If there is a request from member, Membership Admin approves the request to give a role to the member.
+4. If there is a request from a member, Membership Admin approves the request to give a role to the member.
 
 5. If Membership Admin does not approve the request to give a role to the member, that member does not get a membership.
 
 6. If Membership Admin selects Logout, they exit from the system.
 
 
-### 3.2.5 Permission Administrator
+### 3.2.3 Permission Administrator
 
 Use Case:
 * Login
@@ -378,7 +300,7 @@ Use Case:
 
 ![](https://user-images.githubusercontent.com/56334453/102123184-a79b9400-3e57-11eb-8d40-e0c9bed7941e.jpeg)
  
-_Figure 5 Permission Administrator Use Case_
+_Figure 3 Permission Administrator Use Case_
 
 **Brief Description:**
 In Permission Admin diagram (Figure 5) explains the operations of Permission Admin can perform in the application. Permission Admin can perform the following functions: Login, Give permission to the other admins, Logout.
@@ -406,7 +328,6 @@ Login will not be very fast in terms of security.
 
 The limited number of women will be a member of the application. Only the members of the Board can use the application. 
 
-With Cognito Services, the user will be given a role or authority.  
   
 ## 3.5 Design Constraints 
 
