@@ -237,31 +237,7 @@ Priority: Medium
 
 Assumptions: Member and all admins must be connected to the internet.
 
-### 2.2.4 Create a Profile
-
-Summary:  Member and all admins can create a profile after logging in to the application for the first time.
-
-Actor: Member, All admins
-
-Trigger: Hitting the Login button for the first time.
-
-Precondition: Member and all admins must log in to the application.
-
-Basic Sequence:
-
-1.	Member and all admins can be directed to this page after logging in to the application for the first time.
-2.	Member and all admins can add their personal information, their occupation, and their academic background to their profile.
-3.	Member and all admins can filter who can see their information by the privacy settings next to the respective feature.
-
-Exception: Member and all admins can enter their information in the wrong format.
-
-Post Condition: Member’s and all admins’ profiles will be updated. 
-
-Priority: High
-
-Assumptions: Member and all admins must be connected to the internet.
-
-### 2.2.5 View the profile
+### 2.2.4 View the profile
 
 Summary: Members and all admins can view their profile and other member’s profile.
 
@@ -288,7 +264,7 @@ Priority: High
 
 Assumptions: Member and all admins must be connected to the internet.
 
-### 2.2.6 Edit the profile
+### 2.2.5 Edit the profile
 
 Summary: Members and all admins can edit their profile.
 
@@ -312,7 +288,7 @@ Priority: High
 
 Assumptions: Member must be connected to the internet.
 
-### 2.2.7 View the Meetings 
+### 2.2.6 View the Meetings 
 
 Summary: Members and all admins can view the Calendar page and see the meetings.
 
@@ -337,7 +313,7 @@ Priority: Medium
 
 Assumptions: Member and all admins must be connected to the internet.
 
-### 2.2.8 View the chat panel
+### 2.2.7 View the chat panel
 
 Summary: Members and all admins can view the chat panel and communicate with other members.
 
@@ -362,7 +338,7 @@ Priority: Medium
 
 Assumptions: Member and all admins must be connected to the internet.
 
-### 2.2.9 Logout
+### 2.2.8 Logout
 
 Summary: Member and all admins can logout from the application.
 
@@ -384,7 +360,7 @@ Priority: High
 
 Assumptions: Member and all admins must be connected to the internet.
 
-### 2.2.10 Add a Meeting
+### 2.2.9 Add a Meeting
 
 Summary: Member can add meeting to the Calendar page.
 
@@ -407,30 +383,7 @@ Priority: Medium
 
 Assumptions: Member must be connected to the internet.
 
-### 2.2.11 Edit the Meeting 
-
-Summary: Member can edit the meetings on the Calendar page.
-
-Actor: Member
-
-Trigger: Edit button
-
-Precondition: Member must log in to the application, open the Calendar page and a meeting.
-
-Basic Sequence:
-
-1.	Member must hit the Edit Meeting button.
-2.	After changing the information about meeting, they hit the Save button.
-
-Exception: Database connection can be failed.
-
-Post Condition: The meeting will be updated.
-
-Priority: Medium
-
-Assumptions: Member must be connected to the internet.
-
-### 2.2.12 Add a News
+### 2.2.10 Add a News
 
 Summary: Member can add news to the feed page.
 
@@ -453,30 +406,7 @@ Priority: Medium
 
 Assumptions: Member must be connected to the internet.
 
-### 2.2.13 Edit the News
-
-Summary: Member can edit the news on the feed page.
-
-Actor: Member
-
-Trigger: Edit button
-
-Precondition: Member must log in to the application, open the feed page and a news.
-
-Basic Sequence:
-
-1.	Member must hit the Edit button.
-2.	After changing the information about news, they hit the Save button.
-
-Exception: Database connection can be failed.
-
-Post Condition: The news will be updated.
-
-Priority: Medium
-
-Assumptions: Member must be connected to the internet.
-
-### 2.2.14 Check the request forms from member-to-be
+### 2.2.11 Check the request forms from member-to-be
 
 Summary: The Membership Administrator can check the new requests if there are any membership requests or not.
 
@@ -501,7 +431,7 @@ Priority: High
 
 Assumptions: The Membership Administrator must be connected to the internet.
 
-### 2.2.15 Approve/Decline the membership request
+### 2.2.12 Approve/Decline the membership request
 
 Summary: Membership Administrator can approve the request to give a role to a member if the member-to-be is a member of W-COOP.
 
@@ -524,7 +454,7 @@ Priority: High
 
 Assumptions: The Membership Administrator must be connected to the internet.
 
-### 2.2.16 List Roles
+### 2.2.13 List Roles
 
 Summary: Permission Administrator can list the roles given to the users.
 
@@ -549,7 +479,7 @@ Priority: High
 
 Assumptions: The Permission Administrator must be connected to the internet.
 
-### 2.2.17 Give/Take permissions to the users
+### 2.2.14 Give/Take permissions to the users
 
 Summary: Permission Administrator can give roles to the other users.
 
@@ -625,95 +555,86 @@ Draft version of the main pages of the application are in the section below. Sin
 
 #### 5.2.1.1 Home page
 
-![](https://user-images.githubusercontent.com/54441589/103094272-01494e80-460e-11eb-9996-1a217e7641bf.png)
+![](https://user-images.githubusercontent.com/54441589/120857107-72137000-c589-11eb-9080-f80f4610b4e0.png)
 
 _Figure 3 Home Page of the Application_
 
 #### 5.2.1.2 Register page
 
-![](https://user-images.githubusercontent.com/54441589/103032534-508d7180-4571-11eb-84a5-094de0fc2bc3.png)
+![](https://user-images.githubusercontent.com/54441589/120857112-72ac0680-c589-11eb-876b-b464a69e86ee.png)
 
 _Figure 4 Register Page of the Application_
 
 #### 5.2.1.3 Login page
 
-![](https://user-images.githubusercontent.com/54441589/103032635-96e2d080-4571-11eb-9286-5809b0c758fa.png)
+![](https://user-images.githubusercontent.com/54441589/120857113-73449d00-c589-11eb-96a9-4b86e50b0450.png)
+![](https://user-images.githubusercontent.com/54441589/120857115-73dd3380-c589-11eb-94ec-3623f4e44dbf.png)
 
 _Figure 5 Login Page of the Application_
 
-#### 5.2.1.4 Create a Profile Page
+#### 5.2.1.4 Profile Page
 
-![](https://user-images.githubusercontent.com/54441589/103094291-0efed400-460e-11eb-9dfb-cb8ecb7f4c09.png)
-![](https://user-images.githubusercontent.com/54441589/103140227-46947b80-46f5-11eb-8beb-e53689d31d5b.png)
+![](https://user-images.githubusercontent.com/54441589/120857116-73dd3380-c589-11eb-835e-a5c6f121fcf8.png)
+![](https://user-images.githubusercontent.com/54441589/120857119-7475ca00-c589-11eb-8bd8-fff856038e42.png)
 
-_Figure 6 Create a Profile Page of the Application_
+_Figure 6 Profile Page of the Application_
 
-#### 5.2.1.5 Profile Page
+#### 5.2.1.5 Edit Profile Page
 
-![](https://user-images.githubusercontent.com/54441589/103094347-3f467280-460e-11eb-8d90-e9dcd5ac888e.png)
+![](https://user-images.githubusercontent.com/54441589/120857120-750e6080-c589-11eb-9d6f-39911585a635.png)
+![](https://user-images.githubusercontent.com/54441589/120857123-75a6f700-c589-11eb-8e15-1b5ed3c8fc2e.png)
 
-_Figure 7 Profile Page of the Application_
+_Figure 7 Edit Profile Page of the Application_
 
-#### 5.2.1.6 Edit Profile Page
+#### 5.2.1.6 Feed Page 
 
-![](https://user-images.githubusercontent.com/54441589/103140228-48f6d580-46f5-11eb-8099-1640d2f172fa.png)
-![](https://user-images.githubusercontent.com/54441589/103140232-4ac09900-46f5-11eb-9289-d19f5167f53b.png)
+![](https://user-images.githubusercontent.com/54441589/120857124-75a6f700-c589-11eb-83de-a3a919255242.png)
 
-_Figure 8 Edit Profile Page of the Application_
+_Figure 8 Feed Page of the Application_
 
-#### 5.2.1.7 Feed Page 
+#### 5.2.1.7 Add News Page 
 
-![](https://user-images.githubusercontent.com/54441589/103032657-a7934680-4571-11eb-844a-ac6006a026db.png)
+![](https://user-images.githubusercontent.com/54441589/120857127-763f8d80-c589-11eb-9ec9-a19b89655486.png)
 
-_Figure 9 Feed Page of the Application_
+_Figure 9 Add News Page of the Application_
  
 #### 5.2.1.8 Calendar Page
 
-![](https://user-images.githubusercontent.com/54441589/112747696-aeda4e00-8fbf-11eb-9173-6fe6fc5dafdd.png)
+![](https://user-images.githubusercontent.com/54441589/120857128-76d82400-c589-11eb-90dc-08ed65a79762.png)
 
 _Figure 10 Calendar Page of the Application_
 
 #### 5.2.1.9 Add Meeting Page
 
-![](https://user-images.githubusercontent.com/54441589/112747708-bac61000-8fbf-11eb-8e82-1d1cc8d3af33.jpg)
+![](https://user-images.githubusercontent.com/54441589/120857130-76d82400-c589-11eb-9a2d-985d0dd374bf.png)
 
 _Figure 11 Add Meeting Page of the Application_
 
-#### 5.2.1.10 Edit Meeting Page
+#### 5.2.1.10 Chat Room Page
 
-![](https://user-images.githubusercontent.com/54441589/112747717-c87b9580-8fbf-11eb-94c1-e0dcada517b6.jpg)
+![](https://user-images.githubusercontent.com/54441589/120857132-7770ba80-c589-11eb-939f-248994ad65b9.png)
 
-_Figure 12 Edit Meeting Page of the Application_
+_Figure 12 Chat Room Page of the Application_
 
-#### 5.2.1.11 Chat Room Page
+#### 5.2.1.11 Search Page
 
-![](https://user-images.githubusercontent.com/54441589/103032702-c72a6f00-4571-11eb-9a59-20d20211ac4a.png)
+![](https://user-images.githubusercontent.com/54441589/120857135-78095100-c589-11eb-838e-3c6e7bc19419.png)
 
-_Figure 13 Chat Room Page of the Application_
+_Figure 13 Search Page of the Application_
 
-#### 5.2.1.12 Membership Requests Page
+#### 5.2.1.12 View the Profile Page
 
-![](https://user-images.githubusercontent.com/54441589/103094517-ceec2100-460e-11eb-81a3-10a080e1caeb.jpg)
+![](https://user-images.githubusercontent.com/54441589/120857138-78095100-c589-11eb-9851-18c182762c45.png)
+![](https://user-images.githubusercontent.com/54441589/120857142-78a1e780-c589-11eb-96cb-53b2a1705eb3.png)
 
-_Figure 14 Membership Requests Page of the Application_
+_Figure 14 View the Profile Page of the Application_
 
-#### 5.2.1.13 Approve/Decline Membership Request Page
+#### 5.2.1.13 Give/Take Role Page
 
-![](https://user-images.githubusercontent.com/54441589/103094530-dca1a680-460e-11eb-9afc-c0be751da500.jpg)
+![](https://user-images.githubusercontent.com/54441589/120857145-793a7e00-c589-11eb-97b4-5f63f06711d0.png)
+![](https://user-images.githubusercontent.com/54441589/120857101-717ad980-c589-11eb-8c77-3c34917e0ed4.png)
 
-_Figure 15 Approve/Decline Membership Request Page of the Application_
-
-#### 5.2.1.14 Roles Page
-
-![](https://user-images.githubusercontent.com/54441589/103094546-e9be9580-460e-11eb-9cc0-949c5684b95a.png)
-
-_Figure 16 Roles Page of the Application_
-
-#### 5.2.1.15 Give/Take Role Page
-
-![](https://user-images.githubusercontent.com/54441589/103094564-f9d67500-460e-11eb-96d5-781d96f44071.jpg)
-
-_Figure 17 Give/Take Role Page of the Application_
+_Figure 15 Give/Take Role Page of the Application_
 
 # 6. Process Design
 
@@ -725,19 +646,19 @@ Use cases for all users are in the sections below.
 
 ![](https://user-images.githubusercontent.com/54441589/112747606-20fe6300-8fbf-11eb-9858-05bbb8bf140c.png)
 
-_Figure 18 Member Use Case Diagram_
+_Figure 16 Member Use Case Diagram_
 
 ### 6.1.2 Membership Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103032918-428c2080-4572-11eb-970d-cc9a3fdec2d4.jpg)
 
-_Figure 19 Membership Administrator Use Case Diagram_
+_Figure 17 Membership Administrator Use Case Diagram_
  
 ### 6.1.3 Permission Administrator
  
 ![](https://user-images.githubusercontent.com/54441589/103032952-59327780-4572-11eb-8490-7dbcd5612b31.jpg)
 
-_Figure 20 Permission Administrator Use Case Diagram_
+_Figure 18 Permission Administrator Use Case Diagram_
 
 ## 6.2 Sequence Diagrams
 
@@ -747,41 +668,41 @@ Sequence diagrams for all users are in sections below.
 
 ![](https://user-images.githubusercontent.com/54441589/103032965-651e3980-4572-11eb-8a58-9577f5c73701.png)
 
-_Figure 21.1 Member Sequence Diagram_
+_Figure 19.1 Member Sequence Diagram_
  
 ![](https://user-images.githubusercontent.com/54441589/110234016-2a089100-7f39-11eb-98e7-6211f8116615.png)
 
-_Figure 21.2 Member Sequence Diagram (continued)_
+_Figure 19.2 Member Sequence Diagram (continued)_
 
 ![](https://user-images.githubusercontent.com/54441589/103033002-82eb9e80-4572-11eb-94db-a76194d84aa4.png)
 
-_Figure 21.3 Member Sequence Diagram (continued)_
+_Figure 19.3 Member Sequence Diagram (continued)_
 
 ### 6.2.2 Member-To-Be
  
 ![](https://user-images.githubusercontent.com/54441589/103033081-b0d0e300-4572-11eb-8795-4b8fa5a988a4.jpg)
 
-_Figure 22 Member-To-Be Sequence Diagram_
+_Figure 20 Member-To-Be Sequence Diagram_
 
 ### 6.2.3 Membership Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103033092-bb8b7800-4572-11eb-89f1-8cfccbb3f52c.jpg)
 
-_Figure 23 Membership Administrator Sequence Diagram_
+_Figure 21 Membership Administrator Sequence Diagram_
 
 ### 6.2.4 Permission Administrator
 
 ![](https://user-images.githubusercontent.com/54441589/103033121-cba35780-4572-11eb-958a-83a8d11e29ee.jpg)
 
-_Figure 24 Permission Administrator Sequence Diagram_
+_Figure 22 Permission Administrator Sequence Diagram_
 
 # 7.Database Design
 
 ![](https://user-images.githubusercontent.com/54441589/113587784-f30cc480-9637-11eb-8176-3cb9fc3c806a.png)
 
-_Figure 25 Database Design of the Application_
+_Figure 23 Database Design of the Application_
 
-Figure 25 shows the database design of the application. The keys of the tables are shown using key symbol. First key is the Hash key, which is the partition key. Second key is the Range key which will be used to sort the items. Third keys are either global secondary index or local secondary index hash/range keys, which enables to write queries without using the original hash and range keys.
+Figure 23 shows the database design of the application. The keys of the tables are shown using key symbol. First key is the Hash key, which is the partition key. Second key is the Range key which will be used to sort the items. Third keys are either global secondary index or local secondary index hash/range keys, which enables to write queries without using the original hash and range keys.
 
 Catalog, GroupMembers and GroupMessages are referenced to the User table with userId key. User and UserRoles tables are referenced to the Roles table with the roleId key. GroupMembers and GroupMessages tables are referenced to the Group table with the groupId key. 
 
