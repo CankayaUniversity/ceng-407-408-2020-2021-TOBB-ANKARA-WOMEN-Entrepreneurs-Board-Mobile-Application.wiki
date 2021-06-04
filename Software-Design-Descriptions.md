@@ -97,7 +97,7 @@ This Software Design Descriptions (SDD) is a document that provides the details 
 
 ## 1.1. Purpose
 
-This SDD document provides the technical explanation of all hardware and software design of the W-COOP TOBB Mobile Application. 
+This SDD document provides the technical explanation of all hardware and software design of the W-COOP - TOBB Ankara Women Entrepreneurs Board Mobile Application. 
 The purpose of this document is to define and visualize the design considerations, navigation, screen definitions, constraints, process, and database design of the system.
 
 ## 1.2 Scope
