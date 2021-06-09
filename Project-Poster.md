@@ -1,0 +1,1 @@
+![Team 16 Project Poster](https://user-images.githubusercontent.com/64197236/121416887-fdb64380-c971-11eb-9c8f-d0e3f0c761d4.png)
